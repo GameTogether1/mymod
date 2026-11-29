@@ -1,123 +1,152 @@
-/* Tailwind 自定义样式扩展 + ModTogether（一块Mod）嵌入美化 */
-@layer utilities {
-    .text-shadow-neon {
-        text-shadow: 0 0 6px currentColor, 0 0 14px currentColor;
-    }
-    .border-glow {
-        box-shadow: 0 0 6px currentColor, 0 0 14px currentColor;
-    }
-    .bg-glass {
-        background: rgba(15, 23, 42, 0.75);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-    }
-    .card-hover {
-        transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .card-hover:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.45);
-    }
-    .modal-animation-enter {
-        animation: modalFadeIn 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-    }
-    .modal-animation-exit {
-        animation: modalFadeOut 0.2s ease-in forwards;
-    }
-    .tree-animation {
-        animation: modalFadeOut 0.2s ease-in forwards;
-    }
+/* ========================================
+   一块游戏 MOD 库 - 创意工坊赛博暗黑风
+   ======================================== */
+
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    background-color: #060913;
+    background-image:
+        radial-gradient(ellipse 75% 45% at 50% -10%, rgba(16, 185, 129, 0.16), transparent),
+        radial-gradient(ellipse 60% 40% at 85% 25%, rgba(6, 182, 212, 0.12), transparent);
+}
+
+.cyber-grid {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+}
+
+/* 玻璃拟态 */
+.glass-effect {
+    background: rgba(15, 23, 42, 0.82);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+/* 认证弹窗样式 */
+.input-glow:focus {
+    box-shadow: 0 0 0 2px rgba(0, 243, 255, 0.3), 0 0 18px rgba(0, 243, 255, 0.2);
+}
+.input-glow-purple:focus {
+    box-shadow: 0 0 0 2px rgba(191, 0, 255, 0.3), 0 0 18px rgba(191, 0, 255, 0.2);
+}
+.tab-active {
+    background: linear-gradient(90deg, #00f3ff, #10b981);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+.tab-active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #00f3ff, #10b981);
+    box-shadow: 0 0 10px #10b981;
+}
+.loading-spinner {
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-top-color: #10b981;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.btn-shine {
+    position: relative;
+    overflow: hidden;
+}
+.btn-shine::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+    transition: left 0.5s;
+}
+.btn-shine:hover::before {
+    left: 100%;
+}
+
+/* 游戏大厅卡片 */
+.game-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    background: #0d1424;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.28s ease,
+                box-shadow 0.28s ease;
+}
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(16, 185, 129, 0.7);
+    box-shadow: 0 14px 32px -10px rgba(16, 185, 129, 0.32);
+}
+.game-card-scrim {
+    background: linear-gradient(180deg, rgba(6, 9, 19, 0) 0%, rgba(6, 9, 19, 0.25) 45%, rgba(6, 9, 19, 0.94) 100%);
+}
+
+/* MOD 卡片 */
+.mod-card {
+    overflow: hidden;
+    border-radius: 0.9rem;
+    background: rgba(15, 23, 42, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+.mod-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 243, 255, 0.65);
+    box-shadow: 0 12px 28px -8px rgba(0, 243, 255, 0.25);
+}
+.mod-card:hover .mod-title {
+    color: #34d399;
+}
+
+/* 弹窗动效 */
+.modal-enter {
+    animation: modalFadeIn 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
 @keyframes modalFadeIn {
-    from {
-        opacity: 0;
-        transform: scale(0.96) translateY(8px);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-    }
+    from { opacity: 0; transform: scale(0.96) translateY(8px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
 }
 
-@keyframes modalFadeOut {
-    from {
-        opacity: 1;
-        transform: scale(1);
-    }
-    to {
-        opacity: 0;
-        transform: scale(0.96);
-    }
-}
-
-/* 嵌入到 ModTogether（一块Mod）客户端时的清爽模式（保留顶部搜索与登录栏） */
+/* 嵌入到 ModTogether（一块游戏盒子）客户端时的清爽模式 */
 body.modtogether-embed footer,
-body.modtogether-embed #hero-section,
-body.modtogether-embed section.py-12.bg-gradient-to-b {
+body.modtogether-embed #gamebox-section {
     display: none !important;
 }
-
 body.modtogether-embed {
     background: #09090b !important;
 }
-
 body.modtogether-embed main {
-    padding-top: 1rem !important;
+    padding-top: 1.25rem !important;
 }
 
-.alphabet-nav {
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    background: rgba(9, 9, 11, 0.88);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-.game-card {
-    transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    overflow: hidden;
-    border-radius: 0.875rem;
-    background: #18181b;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.game-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px -8px rgba(0, 243, 255, 0.28);
-    border-color: rgba(0, 243, 255, 0.65);
-}
-
-.game-card-overlay {
-    opacity: 1 !important;
-    background: linear-gradient(to top, rgba(9, 9, 11, 0.92) 0%, rgba(9, 9, 11, 0.35) 55%, transparent 100%) !important;
-    transition: background 0.25s ease;
-}
-
-.game-card:hover .game-card-overlay {
-    background: linear-gradient(to top, rgba(9, 9, 11, 0.96) 0%, rgba(9, 9, 11, 0.45) 60%, transparent 100%) !important;
-}
-
-.mod-card {
-    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
-    border-radius: 0.75rem;
-    background: #18181b;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.mod-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 24px -6px rgba(0, 243, 255, 0.28);
-    border-color: rgba(0, 243, 255, 0.65);
-}
-
-.scrollbar-hidden::-webkit-scrollbar {
-    display: none;
-}
-
-.scrollbar-hidden {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-}
+/* 滚动条 */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #060913; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #10b981; }
