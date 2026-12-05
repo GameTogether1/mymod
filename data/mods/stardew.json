@@ -1,0 +1,61 @@
+[
+  {
+    "id": "stardew-smapi",
+    "title": "SMAPI 4.5.2 核心前置引擎（星露谷物语）",
+    "type": "engine",
+    "version": "v4.5.2",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "文件：SMAPI 4.5.2-2400-4-5-2-1773515243.zip\n\n【安装步骤（必装！否则星露谷 MOD 整合包无法运行）】\n1. 下载并解压压缩包，双击运行里面的 `install on Windows.bat`；\n2. 按窗口提示输入数字选择游戏目录并按回车完成安装；\n3. 安装完成后，通过游戏目录里的 `StardewModdingAPI.exe` 启动游戏（或按提示把启动参数填入 Steam 启动选项）；\n4. 装好 SMAPI 后，再通过「一块Mod」导入并开启 50+ 或 152 合 1 整合包即可。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/stardew-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/stardew-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/a153267323f5",
+    "thunderLink": "https://pan.xunlei.com/s/VP7gS21m92WXckffZ-pXDvLFA1?pwd=p74e#"
+  },
+  {
+    "id": "stardew-col-1",
+    "title": "星露谷物语 · 50+ 轻量全汉化整合包（v4.5.2.0）",
+    "type": "collection",
+    "size": "139.7 MB",
+    "tags": [
+      "MOD合集",
+      "全汉化",
+      "轻量版"
+    ],
+    "description": "【使用要点】\n· 必装前置：先安装 SMAPI 4.5.2（本站专区提供）并通过 StardewModdingAPI.exe 启动；本包为 50+ 轻量流畅版，与 152+ 完整版二选一勿同导。\n· 导入「一块Mod」自动拆分为 50 个全汉化独立 MOD，优先开启全部【前置】项，游戏「选项」底部可随时调整参数。\n\n【核心 MOD 简明清单（序号 · 模组名 · 作用）】\n01. 【前置】通用模组配置菜单 — 在游戏选项底部生成可视化 MOD 参数设置页，必开\n02. 【前置】内容补丁（Content Patcher） — 贴图、美化与扩展内容的底层依赖框架，必开\n03. 【美化】动漫面容模组 — 全村民立绘与头像二次元美化升级\n04. 【修改】内置修改器菜单（按 P 键） — 一键调节体力、时间、好感、技能与天气\n05. 【工具】物品生成器（按 I 键） — 随时生成任意物品；对话框开启时按 I 缩放立绘\n06. 【便利】物品百科查询（按 F1 键） — 鼠标指向任意物品或 NPC 按 F1 查看详细攻略与喜好\n07. 【便利】穿墙模式（按 F11 键） — 一键开关穿墙，跑图不再被障碍物卡住\n08. 【建造】即时建造建筑（按 B 键） — 随时随地打开农场建筑菜单瞬间完工\n09. 【农具】召唤拖拉机（按 C 键） — 召唤多功能拖拉机批量耕地、浇水、施肥与收割\n10. 【探索】地图快捷传送（按 M 键） — 打开地图左键点击建筑即可瞬间传送\n11. 【爽玩】快捷加金币（按 Home 键） — 按一次钱包立刻增加 1000 金币\n12. 【其余精选模组】 — 共 50 个轻量全汉化模组，兼顾流畅度与核心种田便利",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/stardew_col_1.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/stardew_col_1.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/175f7559ad90",
+    "thunderLink": "https://pan.xunlei.com/s/VP7gQSIDTWcUlraIVyqJ-n5pA1?pwd=t3f6#",
+    "requires": [
+      "SMAPI 4.5.2 核心前置引擎（星露谷物语）"
+    ]
+  },
+  {
+    "id": "stardew-col-2",
+    "title": "星露谷物语 · 152合1 完整全汉化整合包（v1.6.15，推荐）",
+    "type": "collection",
+    "size": "183.8 MB",
+    "tags": [
+      "MOD合集",
+      "全汉化",
+      "完整版"
+    ],
+    "description": "【使用要点】\n· 必装前置：先安装 SMAPI 4.5.2（本站专区提供）并通过 StardewModdingAPI.exe 启动；本包为 152+ 完整推荐版（适配 v1.6.15），与 50+ 轻量版二选一勿同导。\n· 导入「一块Mod」自动拆分为 152 个全汉化独立 MOD，优先开启全部【前置】项，游戏「选项」底部可随时调整参数。\n\n【核心 MOD 简明清单（序号 · 模组名 · 作用）】\n01. 【前置】通用模组配置菜单 — 在游戏选项底部生成可视化 MOD 参数设置页，必开\n02. 【前置】内容补丁（Content Patcher） — 贴图、美化与大型扩展的底层依赖框架，必开\n03. 【美化】动漫面容模组 — 全村民二次元高清肖像与立绘美化\n04. 【修改】内置修改器菜单（按 P 键） — 一键调节体力、时间、好感、技能与天气\n05. 【工具】物品生成器（按 I 键） — 随时生成任意物品；对话框开启时按 I 缩放立绘\n06. 【便利】物品百科查询（按 F1 键） — 光标悬停物品或 NPC 按 F1 查看完整图鉴与送礼偏好\n07. 【便利】穿墙模式（按 F11 键） — 一键开关无碰撞穿墙移动\n08. 【建造】即时建造建筑（按 B 键） — 随时免费/即时建造升级农场建筑\n09. 【农具】召唤拖拉机（按 C 键） — 召唤拖拉机大范围自动化耕作与收获\n10. 【探索】地图快捷传送（按 M 键） — 打开大地图点击建筑直接传送\n11. 【爽玩】快捷加金币（按 Home 键） — 一键增加 1000 金币\n12. 【全量扩展与美化】 — 共 152 个全汉化模组，涵盖大量新农场地图、自动化设备、建筑家具与角色美化（导入后自动带中文名）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/stardew_col_2.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/stardew_col_2.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/98a26507b8ef",
+    "thunderLink": "https://pan.xunlei.com/s/VP7gQUNPCNE-Uiz1YoZjkckkA1?pwd=zabt#",
+    "requires": [
+      "SMAPI 4.5.2 核心前置引擎（星露谷物语）"
+    ]
+  }
+]

@@ -1,14 +1,99 @@
 [
-    {
-        "id": "RE8WXDY",
-        "title": "无限弹药",
-        "description": "无限弹药，如图",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RE8WXDY1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RE8WXDY1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RE8WXDY2.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/ae0930659536",
-        "thunderLink": "https://pan.xunlei.com/s/VOpMU1oQB2DV9IqL79oIAxusA1?pwd=857k#"
-    }
+  {
+    "id": "resident-evil-8-reframework",
+    "title": "REFramework 核心前置引擎（生化危机8：村庄）",
+    "type": "engine",
+    "size": "2.5 MB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "文件：REFramework-60-1-470-1681918699.zip\n\n【作用与安装说明】\nRE 引擎核心前置框架（含 dinput8.dll），负责解锁松散文件读取、支持脚本类 MOD（血条、伤害数字等）与防止游戏崩溃。\n建议最先导入「一块Mod」并保持开启，进入游戏后按 Insert 键可呼出菜单。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-8-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-8-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/d3dcde1217c7",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eZg0AH2JQeh2zNcBuyRwLA1"
+  },
+  {
+    "id": "resident-evil-8-mod-2",
+    "title": "红色雷斯库",
+    "type": "standalone",
+    "size": "111.5 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑"
+    ],
+    "requires": [
+      "REFramework 核心前置引擎（生化危机8：村庄）"
+    ],
+    "description": "1. 文件夹：红色雷斯库\n- 压缩包：Dimitrescu Red Heat-407-1-0-1708464698.7z\n- 作用：将「蒂米特雷斯库夫人（八尺夫人）」的外观改为红色火辣主题礼服。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-60-1-470-1681918699.zip\n   - 作用：RE 引擎核心前置（dinput8.dll），建议最先导入「一块Mod」并开启。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_1_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_1_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/e3cf181bc431",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eZeg3-LzSMYprF7xnYHpHA1"
+  },
+  {
+    "id": "resident-evil-8-mod-3",
+    "title": "寂静岭护士",
+    "type": "standalone",
+    "size": "1.3 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑"
+    ],
+    "requires": [
+      "REFramework 核心前置引擎（生化危机8：村庄）"
+    ],
+    "description": "\n部分丧尸变为寂静岭中的护士形象\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-60-1-470-1681918699.zip\n   - 作用：RE 引擎核心前置（dinput8.dll），建议最先导入「一块Mod」并开启。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_2_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_2_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/72d6717ea111",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eZZkqopdT6NFHhuJId37GA1"
+  },
+  {
+    "id": "resident-evil-8-mod-4",
+    "title": "米兰达形象重塑",
+    "type": "standalone",
+    "size": "124.3 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑"
+    ],
+    "requires": [
+      "REFramework 核心前置引擎（生化危机8：村庄）"
+    ],
+    "description": "\n其中「米兰达形象重塑」包含多个可选补丁，按需勾选即可。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-60-1-470-1681918699.zip\n   - 作用：RE 引擎核心前置（dinput8.dll），建议最先导入「一块Mod」并开启。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_3_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_3_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/1eedf262ce5f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eZb0OQee6p1tF0S917DQgA1"
+  },
+  {
+    "id": "resident-evil-8-mod-5",
+    "title": "米亚比基尼",
+    "type": "standalone",
+    "size": "70.5 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑"
+    ],
+    "requires": [
+      "REFramework 核心前置引擎（生化危机8：村庄）"
+    ],
+    "description": "\n- 压缩包：Bikini Mia Winters-130-1-0-1622397744.rar\n- 作用：将主角妻子「米亚·温特斯 (Mia Winters)」的服装替换为比基尼。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-60-1-470-1681918699.zip\n   - 作用：RE 引擎核心前置（dinput8.dll），建议最先导入「一块Mod」并开启。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_4_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-8/residentevil8_4_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/0b4a73614cd4",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eZcxagxRxDYifZeOdWEaVA1"
+  }
 ]

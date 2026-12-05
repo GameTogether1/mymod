@@ -1,27 +1,739 @@
 [
-    {
-        "id": "SJCSWQ",
-        "title": "初始武器升级版",
-        "description": "火力全开初始武器",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SJCSWQ1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/SJCSWQ1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RSJCSWQY2.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/36f0ae86b69e",
-        "thunderLink": "https://pan.xunlei.com/s/VOpMUzol4taHwZ-gAYIQ1AbTA1?pwd=bkec#"
-    },
-    {
-        "id": "XGJE",
-        "title": "性感吉尔",
-        "description": "吉尔形象重塑",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/XGJE1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/XGJE1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/XGJE2.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/XGJE3.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/7b35d1d4a41c",
-        "thunderLink": "https://pan.xunlei.com/s/VOpMVUfM1x1fbnE0ENgwMh1aA1?pwd=9kiu#"
-    }
+  {
+    "id": "resident-evil-3-reframework",
+    "title": "REFramework 核心前置引擎（生化危机3：重制版）",
+    "type": "engine",
+    "size": "3.9 MB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "文件：REFramework-882-v1-579-1694991985.zip\n\n【作用与安装说明】\nRE 引擎核心前置框架（含 dinput8.dll），负责解锁松散文件读取、支持脚本类 MOD（血条、伤害数字等）与防止游戏崩溃。\n建议最先导入「一块Mod」并保持开启，进入游戏后按 Insert 键可呼出菜单。\n\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-3-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-3-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/4943536453c2",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euBdA87TTyBl7hBhy7EA2A1"
+  },
+  {
+    "id": "resident-evil-3-mod-2",
+    "title": "3DX 紧身胸衣",
+    "type": "standalone",
+    "size": "216.3 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：3DX 紧身胸衣（4 款配色选 1）：紫心 Purple Hearts / 蛛网 Spiderweb / 绿条纹 Stripes Green / 粉斑马 Zebra Pink\n- 文件夹：90年代少女装扮 → 90s Teen Girl Outfit（90 年代复古少女装）\n- 文件夹：Bodyperfection3 高跟比基尼 → 主包 Heels Bikini + 可选湿身补丁 Wet addon\n- 文件夹：Bodyperfection3 污垢 → Bodyperfection3 Dirt（战损污垢版）\n- 文件夹：Lo → 主包 Io + 可选透视补丁 Io - See Thru (addon)\n- 文件夹：坏警察（4 款变体选 1）：无内裤开档丝袜 / 无内裤无丝袜 / 黑内裤无丝袜 / 黑内裤配丝袜\n- 文件夹：吉儿比基尼（含 4 个坏警察副本 + 32 个比基尼版本/补丁）\n- 用法：先选 1 个最新版主包（如 `Jill Bikini-51-1-21-...rar`），再按喜好叠加 1~2 个补丁（如赤脚 Barefoot / 无枪套 No Holster / 汗湿 Sweaty / 油光 Greased / 皮肤光泽 Skin Shine / 豹纹红白配色等），切勿全选！\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_1_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_1_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/6eaa0d6a9489",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etUO8ira0e2KzqEjnVAlvA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-3",
+    "title": "90年代少女装扮",
+    "type": "standalone",
+    "size": "31.2 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：90年代少女装扮 → 90s Teen Girl Outfit（90 年代复古少女装）\n- 文件夹：Bodyperfection3 高跟比基尼 → 主包 Heels Bikini + 可选湿身补丁 Wet addon\n- 文件夹：Bodyperfection3 污垢 → Bodyperfection3 Dirt（战损污垢版）\n- 文件夹：Lo → 主包 Io + 可选透视补丁 Io - See Thru (addon)\n- 文件夹：坏警察（4 款变体选 1）：无内裤开档丝袜 / 无内裤无丝袜 / 黑内裤无丝袜 / 黑内裤配丝袜\n- 文件夹：吉儿比基尼（含 4 个坏警察副本 + 32 个比基尼版本/补丁）\n- 用法：先选 1 个最新版主包（如 `Jill Bikini-51-1-21-...rar`），再按喜好叠加 1~2 个补丁（如赤脚 Barefoot / 无枪套 No Holster / 汗湿 Sweaty / 油光 Greased / 皮肤光泽 Skin Shine / 豹纹红白配色等），切勿全选！\n- 文件夹：吉儿风衣（3 选 1）：原版 Morningstar Jill I / 减弱物理版 Less Breast Physics / 缩小版 nonRT\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_2_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_2_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/76044d5d7d02",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etSEEa_Hy93Fk6eRwXPTqA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-4",
+    "title": "弹药包装",
+    "type": "standalone",
+    "size": "29.8 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "2. 文件夹：弹药包装 / 手枪弹药包装 / 霰弹包装 / 马格南弹药包装 / 急救喷雾包装\n- 均为 Non-RT DX11 版道具贴图美化包，分别替换突击步枪弹药、手枪弹药、霰弹、马格南弹药、急救喷雾与火药盒的包装封面。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_3_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_3_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/ff2a32440c74",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etuZSJcHSq3SR3Gi4Z6rHA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-5",
+    "title": "海报",
+    "type": "standalone",
+    "size": "667.3 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "1. 核心前置：海报\\REFramework-882-v1-579-1694991985.zip\n- 作用：REFramework 核心框架（dinput8.dll），用于支持脚本类 MOD（血条、伤害数字等），建议优先开启。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_4_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_4_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/4943536453c2",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euBdA87TTyBl7hBhy7EA2A1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-6",
+    "title": "坏警察",
+    "type": "standalone",
+    "size": "148.6 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：坏警察（4 款变体选 1）：无内裤开档丝袜 / 无内裤无丝袜 / 黑内裤无丝袜 / 黑内裤配丝袜\n- 文件夹：吉儿比基尼（含 4 个坏警察副本 + 32 个比基尼版本/补丁）\n- 用法：先选 1 个最新版主包（如 `Jill Bikini-51-1-21-...rar`），再按喜好叠加 1~2 个补丁（如赤脚 Barefoot / 无枪套 No Holster / 汗湿 Sweaty / 油光 Greased / 皮肤光泽 Skin Shine / 豹纹红白配色等），切勿全选！\n- 文件夹：吉儿风衣（3 选 1）：原版 Morningstar Jill I / 减弱物理版 Less Breast Physics / 缩小版 nonRT\n- 文件夹：破衬衫 → Ripped Shirt（破损衬衫）\n- 文件夹：水手制服 → 主包 Full Mod (Nude Bottom) + 可选丁字裤 Thong / 内裤 Underwear 补丁\n- 文件夹：未来科幻 → 主包 Reika-324-2-1 + 5 色发光补丁（黑/绿/橙/紫/红，选 1）\n- 文件夹：性感恶魔 → 主包 Jill Sexy Demon + 8 个可选补丁（黑发/红发/红眼/原眼/去血/去角/无内裤/红皮肤，按需叠加）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_5_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_5_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c916158c837b",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etsGLvN11G0b_g-Hs93wlA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-7",
+    "title": "吉儿比基尼",
+    "type": "standalone",
+    "size": "375.3 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：吉儿比基尼（含 4 个坏警察副本 + 32 个比基尼版本/补丁）\n- 用法：先选 1 个最新版主包（如 `Jill Bikini-51-1-21-...rar`），再按喜好叠加 1~2 个补丁（如赤脚 Barefoot / 无枪套 No Holster / 汗湿 Sweaty / 油光 Greased / 皮肤光泽 Skin Shine / 豹纹红白配色等），切勿全选！\n- 文件夹：吉儿风衣（3 选 1）：原版 Morningstar Jill I / 减弱物理版 Less Breast Physics / 缩小版 nonRT\n- 文件夹：破衬衫 → Ripped Shirt（破损衬衫）\n- 文件夹：水手制服 → 主包 Full Mod (Nude Bottom) + 可选丁字裤 Thong / 内裤 Underwear 补丁\n- 文件夹：未来科幻 → 主包 Reika-324-2-1 + 5 色发光补丁（黑/绿/橙/紫/红，选 1）\n- 文件夹：性感恶魔 → 主包 Jill Sexy Demon + 8 个可选补丁（黑发/红发/红眼/原眼/去血/去角/无内裤/红皮肤，按需叠加）\n- 文件夹：性感哥特 → 选最新版主包 `Jill Sexy Gothic Final Version` + 按需叠加补丁（黑发/白发/眼色/无内裤/无丝袜/去痣/去纹身，不要把 v1.0/v1.01/v1.02 旧主包同时打开！）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-3-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-3-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/1c46df200474",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etmQY5cPwddf9ASVKrCmCA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-8",
+    "title": "吉儿风衣",
+    "type": "standalone",
+    "size": "221.7 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：吉儿风衣（3 选 1）：原版 Morningstar Jill I / 减弱物理版 Less Breast Physics / 缩小版 nonRT\n- 文件夹：破衬衫 → Ripped Shirt（破损衬衫）\n- 文件夹：水手制服 → 主包 Full Mod (Nude Bottom) + 可选丁字裤 Thong / 内裤 Underwear 补丁\n- 文件夹：未来科幻 → 主包 Reika-324-2-1 + 5 色发光补丁（黑/绿/橙/紫/红，选 1）\n- 文件夹：性感恶魔 → 主包 Jill Sexy Demon + 8 个可选补丁（黑发/红发/红眼/原眼/去血/去角/无内裤/红皮肤，按需叠加）\n- 文件夹：性感哥特 → 选最新版主包 `Jill Sexy Gothic Final Version` + 按需叠加补丁（黑发/白发/眼色/无内裤/无丝袜/去痣/去纹身，不要把 v1.0/v1.01/v1.02 旧主包同时打开！）\n- 文件夹：性感女巫 → 主包 Jill Sexy Witch + 7 个可选补丁（发色/眼色/无丝袜，按需叠加）\n- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_7_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_7_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/ec8ad4f5eabb",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etnu1mHKOcAtt-JF1DrJrA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-9",
+    "title": "急救喷雾包装",
+    "type": "standalone",
+    "size": "28.4 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "2. 文件夹：弹药包装 / 手枪弹药包装 / 霰弹包装 / 马格南弹药包装 / 急救喷雾包装\n- 均为 Non-RT DX11 版道具贴图美化包，分别替换突击步枪弹药、手枪弹药、霰弹、马格南弹药、急救喷雾与火药盒的包装封面。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_8_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_8_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/303d71a36b27",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etwKtnDNC7rgq5PSt_QGHA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-10",
+    "title": "加载画面",
+    "type": "standalone",
+    "size": "29.1 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "8. 文件夹：启动画面 / 加载画面 / 加载画面2\n- 启动画面：RE3R NSFW Splash Screens Replacer（替换游戏启动封面）\n- 加载画面：Lewd Slut Jill Loading Screens（替换加载画面，与下面二选一）\n- 加载画面2：NSFW Loading Screens（替换加载画面，与上面二选一）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_9_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_9_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/12b0150dad67",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etgdowcVQWTkVbeB-LySdA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-11",
+    "title": "加载画面2",
+    "type": "standalone",
+    "size": "36.6 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "8. 文件夹：启动画面 / 加载画面 / 加载画面2\n- 启动画面：RE3R NSFW Splash Screens Replacer（替换游戏启动封面）\n- 加载画面：Lewd Slut Jill Loading Screens（替换加载画面，与下面二选一）\n- 加载画面2：NSFW Loading Screens（替换加载画面，与上面二选一）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_10_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_10_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/edf5f90ea02a",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etk-C6VRneW8EEdibaXKVA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-12",
+    "title": "经典库存",
+    "type": "standalone",
+    "size": "8.8 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "3. 文件夹：经典库存\n- Classic Inventory-14-v0-4-1773823495.rar\n- 作用：将物品栏改为老生化危机经典风格。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_11_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_11_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/e74f9b334b29",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euG2PvN11G0b_g-Hs9Q6-A1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-13",
+    "title": "马格南弹药包装",
+    "type": "standalone",
+    "size": "2.5 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "2. 文件夹：弹药包装 / 手枪弹药包装 / 霰弹包装 / 马格南弹药包装 / 急救喷雾包装\n- 均为 Non-RT DX11 版道具贴图美化包，分别替换突击步枪弹药、手枪弹药、霰弹、马格南弹药、急救喷雾与火药盒的包装封面。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_12_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_12_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/f333b453eca3",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euRbPIAIX8Qh2oj3Pu4vzA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-14",
+    "title": "破衬衫",
+    "type": "standalone",
+    "size": "56.1 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：破衬衫 → Ripped Shirt（破损衬衫）\n- 文件夹：水手制服 → 主包 Full Mod (Nude Bottom) + 可选丁字裤 Thong / 内裤 Underwear 补丁\n- 文件夹：未来科幻 → 主包 Reika-324-2-1 + 5 色发光补丁（黑/绿/橙/紫/红，选 1）\n- 文件夹：性感恶魔 → 主包 Jill Sexy Demon + 8 个可选补丁（黑发/红发/红眼/原眼/去血/去角/无内裤/红皮肤，按需叠加）\n- 文件夹：性感哥特 → 选最新版主包 `Jill Sexy Gothic Final Version` + 按需叠加补丁（黑发/白发/眼色/无内裤/无丝袜/去痣/去纹身，不要把 v1.0/v1.01/v1.02 旧主包同时打开！）\n- 文件夹：性感女巫 → 主包 Jill Sexy Witch + 7 个可选补丁（发色/眼色/无丝袜，按需叠加）\n- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_13_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_13_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/9266e7721498",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euDlqa_Hy93Fk6eRwYF3dA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-15",
+    "title": "启动画面",
+    "type": "standalone",
+    "size": "9.0 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "8. 文件夹：启动画面 / 加载画面 / 加载画面2\n- 启动画面：RE3R NSFW Splash Screens Replacer（替换游戏启动封面）\n- 加载画面：Lewd Slut Jill Loading Screens（替换加载画面，与下面二选一）\n- 加载画面2：NSFW Loading Screens（替换加载画面，与上面二选一）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_14_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_14_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/0feb2987a5b0",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etpvF87TTyBl7hBhy6t5pA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-16",
+    "title": "身体抖动",
+    "type": "standalone",
+    "size": "174.3 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "7. 文件夹：身体抖动\n- Jill Physical Plus Jiggle Improvement Non-RT-1293-v1-01-1777245815.zip\n- 作用：增强吉尔身体物理抖动效果（Non-RT DX11 版）。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_15_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_15_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/d13ead66e4fb",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euOZVgxRxDYifZeOdsHXVA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-17",
+    "title": "手枪弹药包装",
+    "type": "standalone",
+    "size": "4.3 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "2. 文件夹：弹药包装 / 手枪弹药包装 / 霰弹包装 / 马格南弹药包装 / 急救喷雾包装\n- 均为 Non-RT DX11 版道具贴图美化包，分别替换突击步枪弹药、手枪弹药、霰弹、马格南弹药、急救喷雾与火药盒的包装封面。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_16_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_16_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/4aec00ec6d6b",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eu5S-Qee6p1tF0S91TGhMA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-18",
+    "title": "水手制服",
+    "type": "standalone",
+    "size": "68.6 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：水手制服 → 主包 Full Mod (Nude Bottom) + 可选丁字裤 Thong / 内裤 Underwear 补丁\n- 文件夹：未来科幻 → 主包 Reika-324-2-1 + 5 色发光补丁（黑/绿/橙/紫/红，选 1）\n- 文件夹：性感恶魔 → 主包 Jill Sexy Demon + 8 个可选补丁（黑发/红发/红眼/原眼/去血/去角/无内裤/红皮肤，按需叠加）\n- 文件夹：性感哥特 → 选最新版主包 `Jill Sexy Gothic Final Version` + 按需叠加补丁（黑发/白发/眼色/无内裤/无丝袜/去痣/去纹身，不要把 v1.0/v1.01/v1.02 旧主包同时打开！）\n- 文件夹：性感女巫 → 主包 Jill Sexy Witch + 7 个可选补丁（发色/眼色/无丝袜，按需叠加）\n- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_17_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_17_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/d56d71b4adb5",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eu9CiJcHSq3SR3Gi4ZLKmA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-19",
+    "title": "损失数量",
+    "type": "standalone",
+    "size": "28 KB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "5. 文件夹：损失数量\n- Damage Numbers v1.0 / v1.1（二选一，建议只开新版 v1.1）\n- 作用：攻击敌人时弹出伤害数字（依赖 REFramework）。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_18_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_18_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/19bd96d3b352",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eu49UtuQFB9-g9DFr_AzTA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-20",
+    "title": "未来科幻",
+    "type": "standalone",
+    "size": "43.1 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：未来科幻 → 主包 Reika-324-2-1 + 5 色发光补丁（黑/绿/橙/紫/红，选 1）\n- 文件夹：性感恶魔 → 主包 Jill Sexy Demon + 8 个可选补丁（黑发/红发/红眼/原眼/去血/去角/无内裤/红皮肤，按需叠加）\n- 文件夹：性感哥特 → 选最新版主包 `Jill Sexy Gothic Final Version` + 按需叠加补丁（黑发/白发/眼色/无内裤/无丝袜/去痣/去纹身，不要把 v1.0/v1.01/v1.02 旧主包同时打开！）\n- 文件夹：性感女巫 → 主包 Jill Sexy Witch + 7 个可选补丁（发色/眼色/无丝袜，按需叠加）\n- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_19_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_19_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/97de891670e2",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eu7vWBL7s6ZdEhH6f91vUA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-21",
+    "title": "霰弹包装",
+    "type": "standalone",
+    "size": "2.6 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "2. 文件夹：弹药包装 / 手枪弹药包装 / 霰弹包装 / 马格南弹药包装 / 急救喷雾包装\n- 均为 Non-RT DX11 版道具贴图美化包，分别替换突击步枪弹药、手枪弹药、霰弹、马格南弹药、急救喷雾与火药盒的包装封面。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_20_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_20_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/897b9daf5a17",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euPrzLReMWJCshKUXbq4yA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-22",
+    "title": "性感恶魔",
+    "type": "standalone",
+    "size": "122.4 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：性感恶魔 → 主包 Jill Sexy Demon + 8 个可选补丁（黑发/红发/红眼/原眼/去血/去角/无内裤/红皮肤，按需叠加）\n- 文件夹：性感哥特 → 选最新版主包 `Jill Sexy Gothic Final Version` + 按需叠加补丁（黑发/白发/眼色/无内裤/无丝袜/去痣/去纹身，不要把 v1.0/v1.01/v1.02 旧主包同时打开！）\n- 文件夹：性感女巫 → 主包 Jill Sexy Witch + 7 个可选补丁（发色/眼色/无丝袜，按需叠加）\n- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_21_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_21_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/9d8b12ba9e15",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eu0pi-iGlwODopj3yeYTOA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-23",
+    "title": "性感哥特",
+    "type": "standalone",
+    "size": "170.4 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：性感哥特 → 选最新版主包 `Jill Sexy Gothic Final Version` + 按需叠加补丁（黑发/白发/眼色/无内裤/无丝袜/去痣/去纹身，不要把 v1.0/v1.01/v1.02 旧主包同时打开！）\n- 文件夹：性感女巫 → 主包 Jill Sexy Witch + 7 个可选补丁（发色/眼色/无丝袜，按需叠加）\n- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_22_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_22_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/21b5098f1a5b",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etxqotuQFB9-g9DFr_4fVA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-24",
+    "title": "性感女巫",
+    "type": "standalone",
+    "size": "95.4 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：性感女巫 → 主包 Jill Sexy Witch + 7 个可选补丁（发色/眼色/无丝袜，按需叠加）\n- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_23_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_23_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/675ce8fd05b9",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etzUHa_Hy93Fk6eRwY00_A1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-25",
+    "title": "血显",
+    "type": "standalone",
+    "size": "6.9 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "4. 文件夹：血显\n- Health Bars v1.2-923-1-2-1714219263.zip\n- 作用：显示敌人血条（依赖 REFramework）。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_24_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_24_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/f71423d54dd0",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euM6y4HyPbTtvca979UhwA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-26",
+    "title": "腰部纹身",
+    "type": "standalone",
+    "size": "403.0 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：腰部纹身 → Version 1 ~ Version 4（4 款纹身样式，选 1）\n- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_25_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_25_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/d90ff869b207",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euK0F6VRneW8EEdibb1uqA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-27",
+    "title": "战斗大师",
+    "type": "standalone",
+    "size": "114.4 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "1. 文件夹：战斗大师（STI 2011 Combat Master 手枪替换，共 12 个包）\n- 主包必选：STI 2011 Combat Master-584-1-0-1633805553.rar（将手枪替换为疾速追杀同款 STI 2011 战斗大师）\n- 可选外观/伤害补丁（按需叠加）：Carbon（碳纤维版）、No Laser（去激光）、Base DMG（还原原版伤害）\n- 可选激光颜色（8 色选 1）：Laser - Blue / Cyan / Magenta / Orange / Purple / Red / White / Yellow\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_26_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_26_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/d715d76bcf12",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eu2lJhDD8PjhdTlhTl9vqA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-28",
+    "title": "蜘蛛吉儿",
+    "type": "standalone",
+    "size": "57.1 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：蜘蛛吉儿 → Spider-Jill（蜘蛛侠战衣风格）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_27_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_27_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/b1131ad1940e",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euIEon46E5dVUy6XrlgIZA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-29",
+    "title": "Bodyperfection3 高跟比基尼",
+    "type": "standalone",
+    "size": "79.6 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：Bodyperfection3 高跟比基尼 → 主包 Heels Bikini + 可选湿身补丁 Wet addon\n- 文件夹：Bodyperfection3 污垢 → Bodyperfection3 Dirt（战损污垢版）\n- 文件夹：Lo → 主包 Io + 可选透视补丁 Io - See Thru (addon)\n- 文件夹：坏警察（4 款变体选 1）：无内裤开档丝袜 / 无内裤无丝袜 / 黑内裤无丝袜 / 黑内裤配丝袜\n- 文件夹：吉儿比基尼（含 4 个坏警察副本 + 32 个比基尼版本/补丁）\n- 用法：先选 1 个最新版主包（如 `Jill Bikini-51-1-21-...rar`），再按喜好叠加 1~2 个补丁（如赤脚 Barefoot / 无枪套 No Holster / 汗湿 Sweaty / 油光 Greased / 皮肤光泽 Skin Shine / 豹纹红白配色等），切勿全选！\n- 文件夹：吉儿风衣（3 选 1）：原版 Morningstar Jill I / 减弱物理版 Less Breast Physics / 缩小版 nonRT\n- 文件夹：破衬衫 → Ripped Shirt（破损衬衫）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_28_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_28_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/5e8e363792de",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etWngUtL5_A2MQOBu16nNA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-30",
+    "title": "Bodyperfection3 污垢",
+    "type": "standalone",
+    "size": "45.3 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：Bodyperfection3 污垢 → Bodyperfection3 Dirt（战损污垢版）\n- 文件夹：Lo → 主包 Io + 可选透视补丁 Io - See Thru (addon)\n- 文件夹：坏警察（4 款变体选 1）：无内裤开档丝袜 / 无内裤无丝袜 / 黑内裤无丝袜 / 黑内裤配丝袜\n- 文件夹：吉儿比基尼（含 4 个坏警察副本 + 32 个比基尼版本/补丁）\n- 用法：先选 1 个最新版主包（如 `Jill Bikini-51-1-21-...rar`），再按喜好叠加 1~2 个补丁（如赤脚 Barefoot / 无枪套 No Holster / 汗湿 Sweaty / 油光 Greased / 皮肤光泽 Skin Shine / 豹纹红白配色等），切勿全选！\n- 文件夹：吉儿风衣（3 选 1）：原版 Morningstar Jill I / 减弱物理版 Less Breast Physics / 缩小版 nonRT\n- 文件夹：破衬衫 → Ripped Shirt（破损衬衫）\n- 文件夹：水手制服 → 主包 Full Mod (Nude Bottom) + 可选丁字裤 Thong / 内裤 Underwear 补丁\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_29_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_29_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/36329182ba97",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etYUSfh4ejwn6jHbs6uWbA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-31",
+    "title": "Lo",
+    "type": "standalone",
+    "size": "34.5 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：Naked Jill Long Hair Wet → Naked Jill Long Hair Wet (RT)（长发湿身清凉吉尔）\n- 文件夹：Vice City Jill → GTA VI Jill (RT)（罪恶都市/GTA6 风格吉尔）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_30_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_30_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/b785e6ee083e",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etahQJHnOxtcT2rM8l1aWA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-32",
+    "title": "M81",
+    "type": "standalone",
+    "size": "159.5 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "画面替换"
+    ],
+    "description": "- 文件夹：M81 → M81Woodland AIO（迷彩战术风合集）\n- 文件夹：3DX 紧身胸衣（4 款配色选 1）：紫心 Purple Hearts / 蛛网 Spiderweb / 绿条纹 Stripes Green / 粉斑马 Zebra Pink\n- 文件夹：90年代少女装扮 → 90s Teen Girl Outfit（90 年代复古少女装）\n- 文件夹：Bodyperfection3 高跟比基尼 → 主包 Heels Bikini + 可选湿身补丁 Wet addon\n- 文件夹：Bodyperfection3 污垢 → Bodyperfection3 Dirt（战损污垢版）\n- 文件夹：Lo → 主包 Io + 可选透视补丁 Io - See Thru (addon)\n- 文件夹：坏警察（4 款变体选 1）：无内裤开档丝袜 / 无内裤无丝袜 / 黑内裤无丝袜 / 黑内裤配丝袜\n- 文件夹：吉儿比基尼（含 4 个坏警察副本 + 32 个比基尼版本/补丁）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_31_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_31_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/d5716ebcb006",
+    "thunderLink": "https://pan.xunlei.com/s/VP7et_GNVPD6TlL-tQgdOKIiA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-33",
+    "title": "Naked Jill Long Hair Wet",
+    "type": "standalone",
+    "size": "52.2 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：Naked Jill Long Hair Wet → Naked Jill Long Hair Wet (RT)（长发湿身清凉吉尔）\n- 文件夹：Vice City Jill → GTA VI Jill (RT)（罪恶都市/GTA6 风格吉尔）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_32_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_32_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_32_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_32_3.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_32_4.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/e965cbfd9e95",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etcuFtuQFB9-g9DFrZi-TA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-34",
+    "title": "UI重置",
+    "type": "standalone",
+    "size": "677 KB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "2. 文件夹：UI重置\n- Frank's UI Rework - Standard-152-1-1-1587250864.rar\n- 作用：重制游戏界面 UI 样式。\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_33_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_33_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/0e846339eda2",
+    "thunderLink": "https://pan.xunlei.com/s/VP7eteJ8jHCGceL4zKFiQOKRA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-3-mod-35",
+    "title": "Vice City Jill",
+    "type": "standalone",
+    "size": "36.2 MB",
+    "tags": [
+      "角色服装",
+      "画面替换",
+      "武器道具"
+    ],
+    "description": "- 文件夹：Vice City Jill → GTA VI Jill (RT)（罪恶都市/GTA6 风格吉尔）\n\n【通用安装提示】\n【使用前必看 —— 版本兼容警告！】\n《生化危机 3 重制版》分为 **DX12 光追次世代版（RT 版）** 与 **DX11 旧版（Non-RT）**，两者的模型/贴图 MOD **互不兼容**！\n- 本目录内同时包含少量 RT 版和大量 Non-RT (DX11) 版 MOD：\n  - 标有 `(RT)` 的：仅限 DX12 次世代光追版游戏使用；\n  - 标有 `(Non RT)` 或早期未标 RT 的老 MOD：仅限 DX11 旧版游戏使用（根目录附带的 `Resident.Evil.3.DX11.v20230427-P2P.torrent` 即为 DX11 版游戏种子）。\n  - 建议用「一块Mod」顶部的【扫描目录筛选】功能自动过滤出匹配你当前游戏版本的压缩包！\n- 冲突提醒：吉尔 (Jill) 服装 MOD 每次只开 1 套主包（可叠加该套专属的 Addon 补丁）；加载画面、弹药包装等同槽位 MOD 也只需选 1 个。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_34_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_34_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_34_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_34_3.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-3/residentevil3_34_4.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/0e6ec9e8ffda",
+    "thunderLink": "https://pan.xunlei.com/s/VP7etiEqIAIX8Qh2oj3PtIj5A1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机3：重制版）"
+    ]
+  }
 ]

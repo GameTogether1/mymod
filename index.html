@@ -51,116 +51,307 @@
         }
     </script>
 </head>
-<body class="text-gray-200 min-h-screen flex flex-col antialiased selection:bg-emerald-500/30 selection:text-white">
-    <div class="cyber-grid"></div>
+<body class="text-gray-200 min-h-screen flex flex-col antialiased selection:bg-amber-500/30 selection:text-white">
 
-    <!-- 顶部导航栏 -->
-    <header class="sticky top-0 z-40 bg-dark/85 backdrop-blur-xl border-b border-white/10">
-        <div class="container mx-auto px-4 md:px-6 py-3 flex items-center justify-between gap-4">
-            <!-- Logo（点击返回游戏大厅） -->
-            <button type="button" id="brand-home-btn" class="flex items-center gap-2.5 shrink-0 group text-left">
-                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-500 flex items-center justify-center shadow-lg shadow-emerald-500/25 group-hover:scale-105 transition-transform">
-                    <i class="fa fa-puzzle-piece text-white text-lg"></i>
-                </div>
-                <div>
-                    <div class="text-base md:text-lg font-extrabold bg-gradient-to-r from-white via-emerald-200 to-cyan-300 bg-clip-text text-transparent leading-tight">一块游戏 MOD 库</div>
-                    <div class="text-[10px] tracking-[0.18em] text-gray-400 uppercase leading-none mt-0.5 hidden sm:block">MOD WORKSHOP</div>
-                </div>
-            </button>
+    <!-- 顶部导航栏（黑金极简吸顶栏） -->
+    <header class="sticky top-0 z-40 bg-[#0a0c10]/90 backdrop-blur-xl border-b border-white/[0.07]">
+        <div class="container mx-auto max-w-[1400px] px-4 md:px-6 py-3 flex items-center justify-between gap-3 md:gap-5">
+            <!-- Logo + 详情页常驻醒目返回按钮 -->
+            <div class="flex items-center gap-3 shrink-0">
+                <button type="button" id="brand-home-btn" class="flex items-center gap-2.5 group text-left">
+                    <div class="w-9 h-9 rounded-lg bg-[#da8e35] flex items-center justify-center shadow-lg shadow-amber-900/30 group-hover:bg-amber-400 transition-colors">
+                        <i class="fa fa-puzzle-piece text-slate-950 text-base"></i>
+                    </div>
+                    <div>
+                        <div class="text-base font-extrabold text-white tracking-tight leading-tight">一块游戏 <span class="text-amber-400">MOD</span></div>
+                        <div class="text-[10px] tracking-[0.2em] text-gray-500 uppercase leading-none mt-0.5 hidden sm:block">NEXUS-STYLE WORKSHOP</div>
+                    </div>
+                </button>
+                <button type="button" id="header-back-lobby-btn" class="hidden items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border border-amber-400/40 text-xs sm:text-sm font-bold transition">
+                    <i class="fa fa-arrow-left"></i>
+                    <span>返回游戏大厅</span>
+                </button>
+            </div>
 
-            <!-- 全局搜索栏（同时支持搜索游戏名 + MOD 名称） -->
+            <!-- 全局搜索栏 -->
             <div class="flex-1 max-w-lg relative" id="global-search-wrap">
                 <div class="relative">
-                    <i class="fa fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-sm"></i>
-                    <input type="text" id="global-search-input" placeholder="搜索游戏或 MOD 名称（如：艾达王、生化危机4）..." autocomplete="off"
-                           class="w-full py-2 pl-10 pr-9 rounded-full bg-dark-light/90 border border-white/10 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-emerald-400 transition">
-                    <button type="button" id="global-search-clear" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white">
+                    <i class="fa fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-500 text-xs"></i>
+                    <input type="text" id="global-search-input" placeholder="搜索游戏或 MOD（如：剑星、生化危机4、REFramework）..." autocomplete="off"
+                           class="w-full py-2 pl-9 pr-9 rounded-lg bg-[#141821] border border-white/[0.08] text-sm text-white placeholder-gray-500 focus:outline-none focus:border-amber-500/70 transition">
+                    <button type="button" id="global-search-clear" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-white">
                         <i class="fa fa-times-circle"></i>
                     </button>
                 </div>
-                <!-- 实时搜索结果下拉 -->
-                <div id="global-search-dropdown" class="hidden absolute left-0 right-0 top-full mt-2 glass-effect rounded-2xl border border-white/15 shadow-2xl max-h-[65vh] overflow-y-auto z-50 p-2"></div>
+                <div id="global-search-dropdown" class="hidden absolute left-0 right-0 top-full mt-2 glass-effect rounded-xl border border-white/10 shadow-2xl max-h-[65vh] overflow-y-auto z-50 p-2"></div>
             </div>
 
             <!-- 登录/用户信息区 -->
             <div class="flex items-center shrink-0" id="auth-section">
-                <button id="login-btn" class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white text-sm font-semibold py-2 px-5 rounded-full transition-all flex items-center gap-2 btn-shine shadow-lg shadow-indigo-500/20">
+                <button id="login-btn" class="bg-white/10 hover:bg-amber-500 hover:text-slate-950 text-white text-sm font-semibold py-2 px-4 rounded-lg border border-white/10 hover:border-amber-400 transition-all flex items-center gap-2">
                     <i class="fa fa-user-circle"></i><span>登录</span>
                 </button>
             </div>
         </div>
     </header>
 
-    <main class="flex-1 container mx-auto px-4 md:px-6 pt-8 pb-16">
+    <main class="flex-1 container mx-auto max-w-[1400px] px-4 md:px-6 pt-8 pb-20">
         <!-- 加载提示 -->
-        <div id="loading-state" class="py-20 text-center text-gray-400">
-            <i class="fa fa-spinner fa-spin text-3xl text-emerald-400 mb-3"></i>
-            <p class="text-sm">正在加载游戏数据...</p>
+        <div id="loading-state" class="py-24 text-center text-gray-400">
+            <i class="fa fa-spinner fa-spin text-2xl text-amber-400 mb-3"></i>
+            <p class="text-xs tracking-wide">正在加载 MOD 工坊...</p>
         </div>
 
-        <!-- 视图 1：游戏大厅（简洁：游戏展示 + 底部游戏盒子） -->
+        <!-- 视图 1：旗舰游戏大厅 -->
         <div id="games-lobby-view" class="hidden space-y-12">
-            <!-- 游戏展示网格 -->
-            <section>
-                <div id="games-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+            <!-- 顶部工坊概览头（精致克制，有高级感） -->
+            <section class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-white/[0.07]">
+                <div class="space-y-2">
+                    <div class="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.18em] text-amber-400 uppercase">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                        <span>GAME MOD DIRECTORY</span>
+                    </div>
+                    <h1 class="text-3xl md:text-4xl font-black text-white tracking-tight">选择游戏，探索 MOD 专区</h1>
+                    <p class="text-sm text-gray-400 max-w-2xl">涵盖必备前置引擎、精选独立外观与全汉化整合包，搭配「一块游戏盒子」一键部署管理。</p>
+                </div>
+                <div id="lobby-stats-bar" class="flex items-center gap-6 shrink-0">
+                    <div>
+                        <div id="stat-total-games" class="text-2xl font-black text-white font-mono">12</div>
+                        <div class="text-[11px] text-gray-500 mt-0.5">支持大作</div>
+                    </div>
+                    <div class="h-8 w-px bg-white/10"></div>
+                    <div>
+                        <div id="stat-total-mods" class="text-2xl font-black text-amber-400 font-mono">3,047</div>
+                        <div class="text-[11px] text-gray-500 mt-0.5">收录 MOD 数</div>
+                    </div>
+                    <div class="h-8 w-px bg-white/10"></div>
+                    <div>
+                        <div class="text-2xl font-black text-white font-mono">3 类</div>
+                        <div class="text-[11px] text-gray-500 mt-0.5">前置 · 独立 · 合集</div>
+                    </div>
+                </div>
             </section>
 
-            <!-- 底部：一块游戏盒子板块 -->
-            <section id="gamebox-section">
-                <div class="rounded-2xl p-[1px] bg-gradient-to-r from-emerald-500/50 via-cyan-500/50 to-amber-500/50 shadow-2xl">
-                    <div class="rounded-[calc(1rem-1px)] bg-dark-light/95 px-6 py-7 md:px-8 md:py-8 flex flex-col md:flex-row items-center justify-between gap-6">
-                        <div class="flex items-center gap-4 text-center md:text-left flex-col md:flex-row">
-                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 via-orange-500 to-pink-500 flex items-center justify-center shadow-lg shadow-orange-500/25 shrink-0">
-                                <i class="fa fa-cube text-2xl text-white"></i>
-                            </div>
-                            <div>
-                                <h2 class="text-xl md:text-2xl font-extrabold text-white">一块游戏盒子 <span class="text-sm font-semibold text-amber-400 ml-1.5">GameTogether Box</span></h2>
-                                <p class="text-xs md:text-sm text-gray-400 mt-1">聚合全站游戏与 MOD 资源，支持 MOD 一键下载自动安装与本地统一管理。</p>
-                            </div>
-                        </div>
-                        <a href="https://gitee.com/GameTogether1/game-together-release/releases/download/v1.0.6/GameTogether_v1.0.6.zip"
-                           target="_blank" rel="noopener noreferrer"
-                           class="shrink-0 px-7 py-3 rounded-full bg-gradient-to-r from-amber-500 via-orange-500 to-pink-500 hover:opacity-95 text-white font-bold text-sm inline-flex items-center gap-2 shadow-lg shadow-orange-500/25 transition transform hover:scale-[1.03] btn-shine">
-                            <i class="fa fa-download"></i>
-                            <span>下载一块游戏盒子 (v1.0.6)</span>
-                        </a>
+            <!-- 方案 A：极简单行可折叠「MOD 使用须知」条 -->
+            <section id="mod-notice-bar" class="rounded-xl bg-[#12151c] border border-amber-500/25 overflow-hidden">
+                <button type="button" id="toggle-mod-notice-btn" class="w-full px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-white/[0.02] transition">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                        <span class="w-6 h-6 rounded-md bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0 text-xs">
+                            <i class="fa fa-exclamation-triangle"></i>
+                        </span>
+                        <span class="text-xs sm:text-sm text-gray-300 truncate">
+                            <strong class="text-amber-300 font-bold">MOD 使用须知：</strong>MOD 受游戏版本与电脑配置影响，使用需具备一定电脑基础，安装前建议备份存档
+                        </span>
                     </div>
+                    <span class="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold text-amber-400">
+                        <span id="toggle-mod-notice-label">展开查看</span>
+                        <i id="toggle-mod-notice-icon" class="fa fa-chevron-down text-[10px] transition-transform duration-200"></i>
+                    </span>
+                </button>
+                <div id="mod-notice-panel" class="hidden border-t border-white/[0.07] px-4 py-4 bg-[#0d1017]/80">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs leading-relaxed text-gray-300">
+                        <div class="rounded-lg bg-[#141821] border border-white/[0.06] p-3.5">
+                            <div class="font-bold text-amber-300 mb-1"><i class="fa fa-desktop mr-1.5"></i>1. 版本与配置兼容</div>
+                            <p class="text-gray-400">MOD 对游戏版本号（如 DX11 / DX12 光追版、正版 / 学习版）及电脑软硬件环境较为敏感，不同配置或游戏本体更新后，均可能导致 MOD 不生效、画面异常甚至游戏无法启动。</p>
+                        </div>
+                        <div class="rounded-lg bg-[#141821] border border-white/[0.06] p-3.5">
+                            <div class="font-bold text-amber-300 mb-1"><i class="fa fa-cogs mr-1.5"></i>2. 前置与冲突原则</div>
+                            <p class="text-gray-400">带「前置引擎」的游戏需优先安装并开启前置；替换同一角色服装、武器或界面的 MOD 每次仅开启 1 套，切勿将合集内所有 MOD 盲目全开。</p>
+                        </div>
+                        <div class="rounded-lg bg-[#141821] border border-white/[0.06] p-3.5">
+                            <div class="font-bold text-amber-300 mb-1"><i class="fa fa-shield mr-1.5"></i>3. 操作门槛与备份</div>
+                            <p class="text-gray-400">使用 MOD 需具备一定的电脑文件操作与排错基础；安装前强烈建议<strong class="text-gray-200">提前备份游戏存档</strong>，搭配「一块游戏盒子」管理可随时一键关闭并还原纯净游戏。</p>
+                        </div>
+                        <div class="rounded-lg bg-[#141821] border border-white/[0.06] p-3.5">
+                            <div class="font-bold text-amber-300 mb-1"><i class="fa fa-info-circle mr-1.5"></i>4. 风险与免责声明</div>
+                            <p class="text-gray-400">本站 MOD 均整理自玩家社区并附有实测说明，仅供个人学习交流，因系统环境、版本差异或操作不当导致的存档损坏与运行异常需自行承担。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2:3 高清竖版海报游戏网格（每页 12 款 + 翻页导航） -->
+            <section class="space-y-6">
+                <div id="games-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-5"></div>
+                <div id="games-pagination" class="hidden flex flex-wrap items-center justify-center gap-2 pt-2"></div>
+            </section>
+
+            <!-- 底部：一块游戏盒子（哑光黑金高级条） -->
+            <section id="gamebox-section">
+                <div class="rounded-xl bg-[#12151c] border border-white/[0.08] px-6 py-6 md:px-8 md:py-7 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="flex items-center gap-4 text-center md:text-left flex-col md:flex-row">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center shrink-0">
+                            <i class="fa fa-cube text-xl text-amber-400"></i>
+                        </div>
+                        <div>
+                            <div class="flex items-center justify-center md:justify-start gap-2">
+                                <h2 class="text-lg md:text-xl font-extrabold text-white">一块游戏盒子</h2>
+                                <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-400/30">v2.0.2</span>
+                            </div>
+                            <p class="text-xs md:text-sm text-gray-400 mt-1">支持自动识别游戏目录、压缩包一键拆分入库、冲突检测与开关管理。</p>
+                        </div>
+                    </div>
+                    <a href="https://gitee.com/GameTogether1/game-together-release/releases/download/v2.0.2/GameTogether_v2.0.2.zip"
+                       target="_blank" rel="noopener noreferrer"
+                       class="shrink-0 px-6 py-2.5 rounded-lg bg-[#da8e35] hover:bg-amber-400 text-slate-950 font-extrabold text-sm inline-flex items-center gap-2 transition">
+                        <i class="fa fa-download"></i>
+                        <span>下载桌面客户端</span>
+                    </a>
                 </div>
             </section>
         </div>
 
-        <!-- 视图 2：单游戏 MOD 列表页（页面内直接展开，告别弹窗套弹窗） -->
-        <section id="game-mods-view" class="hidden space-y-6">
-            <!-- 游戏横幅头 -->
-            <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-dark-light">
-                <img id="active-game-bg" src="" alt="" class="absolute inset-0 w-full h-full object-cover opacity-25 blur-sm scale-105">
-                <div class="absolute inset-0 bg-gradient-to-r from-dark via-dark/85 to-dark/50"></div>
-                <div class="relative p-5 md:p-7 flex flex-col md:flex-row md:items-center justify-between gap-5">
-                    <div class="flex items-center gap-4">
-                        <img id="active-game-cover" src="" alt="" class="w-24 h-16 md:w-32 md:h-20 object-cover rounded-xl border border-white/15 shadow-lg shrink-0">
-                        <div>
-                            <button type="button" id="back-to-lobby-btn" class="inline-flex items-center gap-1.5 text-xs text-emerald-400 hover:text-emerald-300 mb-1.5 transition">
-                                <i class="fa fa-arrow-left"></i><span>返回游戏大厅</span>
-                            </button>
-                            <h2 id="active-game-title" class="text-2xl md:text-3xl font-black text-white"></h2>
-                            <p id="active-game-mod-count" class="text-xs text-gray-400 mt-0.5"></p>
+        <!-- 视图 2：N网风格 · 单游戏 MOD 中心 -->
+        <section id="game-mods-view" class="hidden space-y-5">
+            <!-- 醒目面包屑与返回大厅操作条 -->
+            <div class="flex flex-wrap items-center justify-between gap-3 bg-[#12151c] border border-white/[0.08] rounded-xl px-4 py-3">
+                <div class="flex items-center gap-3">
+                    <button type="button" id="back-to-lobby-btn" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#da8e35] hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition">
+                        <i class="fa fa-arrow-left"></i>
+                        <span>返回游戏大厅</span>
+                    </button>
+                    <div class="hidden sm:flex items-center gap-2 text-xs text-gray-400">
+                        <span>MOD 大厅</span>
+                        <i class="fa fa-angle-right text-gray-600"></i>
+                        <span id="breadcrumb-game-title" class="text-white font-semibold"></span>
+                    </div>
+                </div>
+                <span class="text-xs text-gray-400">
+                    <i class="fa fa-info-circle text-amber-400 mr-1"></i>建议先安装「前置引擎」再装独立 MOD
+                </span>
+            </div>
+
+            <!-- 电影级高清游戏 Hero 横幅（1920px 无模糊原画 + 左侧 2:3 竖版封套） -->
+            <div class="rounded-xl overflow-hidden border border-white/[0.08] bg-[#12151c] shadow-2xl">
+                <div class="relative min-h-[190px] md:min-h-[220px] flex items-end p-5 md:p-7">
+                    <img id="active-game-bg" src="" alt="" class="absolute inset-0 w-full h-full object-cover object-center">
+                    <div class="hero-vignette absolute inset-0"></div>
+                    <div class="relative flex items-end gap-5 w-full">
+                        <img id="active-game-cover" src="" alt="" class="w-20 h-28 md:w-28 md:h-40 object-cover rounded-lg border border-white/15 shadow-2xl shrink-0">
+                        <div class="pb-1">
+                            <div class="text-[11px] font-bold tracking-[0.18em] text-amber-400 uppercase mb-1">MOD WORKSHOP</div>
+                            <h2 id="active-game-title" class="text-2xl md:text-4xl font-black text-white tracking-tight drop-shadow"></h2>
+                            <div id="active-game-stats" class="flex flex-wrap items-center gap-2 mt-3 text-xs"></div>
                         </div>
                     </div>
+                </div>
 
-                    <!-- 本游戏内 MOD 筛选框 -->
-                    <div class="relative w-full md:w-72">
-                        <i class="fa fa-filter absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs"></i>
-                        <input type="text" id="game-mod-filter" placeholder="在当前游戏中筛选 MOD..."
-                               class="w-full py-2.5 pl-9 pr-4 rounded-xl bg-dark/80 border border-white/15 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-emerald-400">
+                <!-- N网核心一级分类 Tabs（全部 / 前置引擎 / 独立 MOD / MOD 合集） -->
+                <div class="border-t border-white/10 bg-[#10141d] px-4 md:px-6 flex items-center justify-between gap-4 overflow-x-auto">
+                    <div id="nexus-type-tabs" class="flex items-center gap-1">
+                        <button type="button" class="nexus-tab active" data-type="all">
+                            <i class="fa fa-th-large text-xs"></i><span>全部资源</span>
+                            <span id="tab-count-all" class="px-1.5 py-0.5 rounded-md bg-white/10 text-[11px] font-mono">0</span>
+                        </button>
+                        <button type="button" class="nexus-tab" data-type="engine">
+                            <i class="fa fa-cogs text-amber-400 text-xs"></i><span>前置引擎</span>
+                            <span id="tab-count-engine" class="px-1.5 py-0.5 rounded-md bg-amber-500/15 text-amber-300 text-[11px] font-mono">0</span>
+                        </button>
+                        <button type="button" class="nexus-tab" data-type="standalone">
+                            <i class="fa fa-puzzle-piece text-emerald-400 text-xs"></i><span>独立 MOD</span>
+                            <span id="tab-count-standalone" class="px-1.5 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 text-[11px] font-mono">0</span>
+                        </button>
+                        <button type="button" class="nexus-tab" data-type="collection">
+                            <i class="fa fa-cubes text-purple-400 text-xs"></i><span>MOD 合集</span>
+                            <span id="tab-count-collection" class="px-1.5 py-0.5 rounded-md bg-purple-500/15 text-purple-300 text-[11px] font-mono">0</span>
+                        </button>
                     </div>
                 </div>
             </div>
 
-            <!-- MOD 标签筛选条（当游戏内 MOD 配置了 tag 字段时自动显示） -->
-            <div id="game-mod-tags" class="hidden flex-wrap gap-2"></div>
+            <!-- 必备前置引擎快捷置顶条（当前游戏存在前置引擎时自动显示） -->
+            <div id="engine-banner" class="hidden rounded-xl border border-amber-500/30 bg-amber-500/10 p-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-300 flex items-center justify-center shrink-0">
+                            <i class="fa fa-cogs"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-amber-200">必备前置引擎 / 框架</div>
+                            <div class="text-xs text-amber-200/75">大部分独立 MOD 需要先安装以下前置工具才能生效</div>
+                        </div>
+                    </div>
+                    <div id="engine-quick-list" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
 
-            <!-- MOD 卡片网格 -->
-            <div id="mods-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+            <!-- N网双栏主体：左侧筛选边栏 + 右侧 MOD 展示区 -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                <!-- 左侧筛选栏（桌面端 sticky） -->
+                <aside class="lg:col-span-3 space-y-4 lg:sticky lg:top-20">
+                    <!-- 分类导航卡 -->
+                    <div class="rounded-xl bg-[#141923] border border-white/10 p-4 space-y-2">
+                        <div class="text-xs font-bold uppercase tracking-wider text-gray-400 px-1 mb-2 flex items-center justify-between">
+                            <span>资源分区</span>
+                            <i class="fa fa-sliders text-amber-400"></i>
+                        </div>
+                        <div id="sidebar-type-list" class="space-y-1">
+                            <button type="button" class="sidebar-cat-btn active" data-type="all">
+                                <span class="flex items-center gap-2"><i class="fa fa-th-large w-4 text-center text-gray-400"></i>全部资源</span>
+                                <span id="side-count-all" class="text-xs font-mono opacity-75">0</span>
+                            </button>
+                            <button type="button" class="sidebar-cat-btn" data-type="engine">
+                                <span class="flex items-center gap-2"><i class="fa fa-cogs w-4 text-center text-amber-400"></i>前置引擎</span>
+                                <span id="side-count-engine" class="text-xs font-mono opacity-75">0</span>
+                            </button>
+                            <button type="button" class="sidebar-cat-btn" data-type="standalone">
+                                <span class="flex items-center gap-2"><i class="fa fa-puzzle-piece w-4 text-center text-emerald-400"></i>独立 MOD</span>
+                                <span id="side-count-standalone" class="text-xs font-mono opacity-75">0</span>
+                            </button>
+                            <button type="button" class="sidebar-cat-btn" data-type="collection">
+                                <span class="flex items-center gap-2"><i class="fa fa-cubes w-4 text-center text-purple-400"></i>MOD 合集</span>
+                                <span id="side-count-collection" class="text-xs font-mono opacity-75">0</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 标签筛选卡（有标签时自动显示） -->
+                    <div id="sidebar-tags-card" class="hidden rounded-xl bg-[#141923] border border-white/10 p-4">
+                        <div class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3 flex items-center justify-between">
+                            <span>细分类标签</span>
+                            <button type="button" id="reset-tag-btn" class="hidden text-[11px] text-amber-400 hover:underline font-normal normal-case">清除</button>
+                        </div>
+                        <div id="game-mod-tags" class="flex flex-wrap gap-1.5"></div>
+                    </div>
+                </aside>
+
+                <!-- 右侧主内容区 -->
+                <div class="lg:col-span-9 space-y-4">
+                    <!-- N网顶部筛选/排序/视图切换工具条 -->
+                    <div class="rounded-xl bg-[#141923] border border-white/10 p-3 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                        <div class="relative flex-1">
+                            <i class="fa fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs"></i>
+                            <input type="text" id="game-mod-filter" placeholder="搜索当前游戏的 MOD 名称、标签或简介..."
+                                   class="w-full py-2 pl-9 pr-4 rounded-lg bg-[#0b0e14] border border-white/10 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-amber-400">
+                        </div>
+
+                        <div class="flex items-center gap-2 shrink-0">
+                            <select id="game-mod-sort" class="py-2 px-3 rounded-lg bg-[#0b0e14] border border-white/10 text-xs text-gray-200 focus:outline-none focus:border-amber-400">
+                                <option value="default">推荐排序（前置优先）</option>
+                                <option value="title-asc">名称 A → Z</option>
+                                <option value="title-desc">名称 Z → A</option>
+                            </select>
+
+                            <div class="inline-flex rounded-lg bg-[#0b0e14] border border-white/10 p-0.5">
+                                <button type="button" id="view-grid-btn" title="网格卡片视图" class="px-2.5 py-1.5 rounded-md text-xs bg-amber-500 text-slate-950 font-bold transition">
+                                    <i class="fa fa-th-large"></i>
+                                </button>
+                                <button type="button" id="view-list-btn" title="紧凑列表视图" class="px-2.5 py-1.5 rounded-md text-xs text-gray-400 hover:text-white transition">
+                                    <i class="fa fa-list"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 结果计数提示 -->
+                    <div class="flex items-center justify-between text-xs text-gray-400 px-1">
+                        <span id="mods-result-summary">正在加载...</span>
+                    </div>
+
+                    <!-- MOD 网格/列表容器 -->
+                    <div id="mods-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+                </div>
+            </div>
         </section>
     </main>
 
@@ -176,7 +367,11 @@
             <div class="glass-effect rounded-2xl w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden pointer-events-auto border border-white/15 shadow-2xl modal-enter">
                 <div class="flex items-center justify-between px-5 py-4 border-b border-white/10 shrink-0">
                     <div class="min-w-0 pr-4">
-                        <span id="modal-mod-game-badge" class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 mb-1"></span>
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span id="modal-mod-game-badge" class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-white/10 text-gray-200 border border-white/10"></span>
+                            <span id="modal-mod-type-badge" class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full"></span>
+                            <span id="modal-mod-meta-badge" class="hidden text-[11px] text-gray-400 font-mono"></span>
+                        </div>
                         <h3 id="modal-mod-title" class="text-lg md:text-xl font-bold text-white truncate"></h3>
                     </div>
                     <button id="close-detail-modal" class="w-9 h-9 rounded-lg hover:bg-white/10 text-gray-400 hover:text-white flex items-center justify-center shrink-0 transition">

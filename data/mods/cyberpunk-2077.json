@@ -1,0 +1,71 @@
+[
+  {
+    "id": "cyberpunk-2077-col-0",
+    "title": "赛博朋克 2077 11合1全汉化超大整合包（v2.5）",
+    "type": "collection",
+    "tags": [
+      "MOD合集",
+      "全汉化",
+      "超大整合包"
+    ],
+    "description": "【使用要点】\n· 01 ~ 11 号均为标准分卷整合包（适配 v2.5），支持「一块Mod」直导自动拆分；总计约 102 GB，请按需挑选导入并预留充足同盘空间。\n· 推荐开启顺序：必先开启 01 全汉化前置包；玩服装/武器再开 02 虚拟商店包 + 11 服装前置；12、13 号为独立工具包，切勿导入一块Mod。\n\n【合集清单（序号 · 文件名 · 作用）】\n01. 01.赛博朋克2077v2.5-全汉化前置包_...zip（113 MB） — 必装！含 CET、RED4ext、redscript、ArchiveXL、TweakXL、Codeware、设置菜单等全套底层框架\n02. 02.赛博朋克2077v2.5-虚拟商店包_...zip（42 MB） — 在 V 公寓电脑新增虚拟网店，用于购买 MOD 服装与武器\n03. 03.赛博朋克2077v2.5-调整+功能+技能+黑客+公寓_...zip（11.4 GB） — 战斗技能重制、黑客扩展、公寓互动装修与画质便利功能\n04. 04.赛博朋克2077v2.5-车辆包_...zip（5.15 GB） — 海量新增超跑、机车、改装载具与虚拟车行\n05. 05.赛博朋克2077v2.5-武器包_...zip（9.24 GB） — 海量新增自定义枪械、近战武器、配件与不朽武器美化\n06. 06.赛博朋克2077v2.5-美化包_...zip（5.61 GB） — 角色与 NPC 颜值美化、皮肤材质、发型与光影特效\n07. 07.赛博朋克2077v2.5-服装包1号轻量包_...zip（14.5 GB） — 精选轻量服装合集（硬盘有限优先选，搭配 02 + 11 使用）\n08. 08.赛博朋克2077v2.5-服装包2号_...zip（55.5 GB） — 超大容量海量服装扩展包（拆分需 10~20 分钟，预留 70 GB+ 空间）\n09. 09.赛博朋克2077v2.5-预设+新任务包_...zip（61 MB） — 新增自定义支线任务、委托剧情与角色/画质预设\n10. 10.赛博朋克2077v2.5-V的脸部定制预设美化_...zip（483 MB） — 主角 V 高颜值捏脸预设与五官妆容素材\n11. 11.赛博朋克2077v2.5-服装前置_...zip（72 MB） — 服装身形/穿衣槽位/贴图前置，玩 07/08 服装包必开\n12. 【DLSS5】DLSS5神经渲染一键包(ReShade6.8+RenoDX)-v1.0.0.zip（116 MB） — 独立画质/HDR 渲染包，需手动装到 bin\\x64\\，勿导入一块Mod\n13. Cyberpunk 2077v2.5验证完整性文件.zip（1.38 GB） — v2.5 原版文件修复备份包，仅报错修复时手动覆盖，勿导入一块Mod",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_0.png",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_0.png"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/95d0191ed8f3",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euvfv-iGlwODopj3yfV22A1?pwd=njt9#",
+    "size": "101.27 GB"
+  },
+  {
+    "id": "cyberpunk-2077-col-1",
+    "title": "赛博朋克 2077 大型综合 MOD 合集 1（共299款）",
+    "type": "collection",
+    "tags": [
+      "MOD合集",
+      "综合合集"
+    ],
+    "description": "【使用要点】\n· 目录共 299 个已编号压缩包（001 ~ 299，适配 v2.5），全部支持「一块Mod」直接导入自动部署至游戏根目录。\n· 务必优先开启 001 ~ 019 号核心前置，其余 020 ~ 299 号可按需批量开启。\n\n【合集清单（序号 · 文件名 · 作用）】\n001. 001_CET 1.38.1 - Game version 2.5...zip — 必开核心：Cyber Engine Tweaks 控制台与 Lua 脚本框架\n002. 002_RED4ext 2380 1.31.1...zip — 必开核心：原生 C++ 插件扩展加载器\n003. 003_redscript 1511 0.5.32...zip — 必开核心：脚本编译框架，多数玩法与修复 MOD 必备\n004. 004_ArchiveXL 4198 1.28.8...zip — 必开核心：动态资源扩展框架，新增服装/任务/物品必备\n005. 005_TweakXL 4197 1.12.2...zip — 必开核心：游戏数值与记录动态修改框架\n006. 006_Codeware 7780 1.21.4...zip — 必开核心：脚本底层库与 UI 扩展核心前置\n007. 007_Input Loader v0.2.6 for 2.50...zip — 必开核心：自定义按键绑定加载器\n008. 008_Mod Settings v0.2.30 for 2.50...zip — 必开核心：游戏设置内 MOD 参数菜单前置\n009. 009_Native Settings UI 1.97...zip — 必开核心：原生风格 MOD 设置界面\n010. 010_Native Settings UI Side Menu Add-on...zip — 推荐前置：Native Settings UI 侧边栏扩展\n011. 011_Unified Mod Settings 28308 2.8.1...rar — 推荐前置：统一整合各 MOD 设置菜单\n012. 012_Equipment-EX 6945 1.3.1...zip — 推荐前置：多层自由穿衣与衣橱槽位扩展系统\n013. 013_Appearance Menu Mod (AMM 2.18.0)...zip — 推荐前置：刷怪、换装、场景布置与拍照神器\n014 ~ 019. 其余辅助前置框架 — 音频/商店/界面等配套依赖，建议一并开启\n020 ~ 299. 综合玩法与画质合集（共 280 款） — 涵盖画质增强、Bug 修复、恋爱互动、公寓养猫、战斗与任务扩展（完整逐项清单见网盘内附说明.txt）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_1.png",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_1.png"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/43e772626184",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ev2PN5cPwddf9ASVKsfpHA1?pwd=dn5i#",
+    "size": "3.83 GB"
+  },
+  {
+    "id": "cyberpunk-2077-col-2",
+    "title": "赛博朋克 2077 大型综合 MOD 合集 2（共363款）",
+    "type": "collection",
+    "tags": [
+      "MOD合集",
+      "综合合集"
+    ],
+    "description": "【使用要点】\n· 目录共 363 个已编号压缩包（001 ~ 363，适配 v2.5），已清理不适用文件，100% 支持「一块Mod」直接导入。\n· 务必优先开启 001 ~ 014 号核心前置，其余 015 ~ 363 号可按需批量开启。\n\n【合集清单（序号 · 文件名 · 作用）】\n001. 001_CET 1.38.1 - Game version 2.5...zip — 必开核心：控制台与 Lua 脚本基础框架\n002. 002_RED4ext 2380 1.31.0...zip — 必开核心：原生 C++ 插件扩展加载器\n003. 003_redscript 1511 0.5.32...zip — 必开核心：脚本编译框架\n004. 004_ArchiveXL 4198 1.28.6...zip — 必开核心：动态资源扩展框架\n005. 005_TweakXL 4197 1.12.0...zip — 必开核心：游戏数值与记录动态修改框架\n006. 006_Codeware 7780 1.21.2...zip — 必开核心：脚本底层库与 UI 扩展核心前置\n007. 007_Input Loader v0.2.6 for 2.50...zip — 必开核心：自定义按键绑定加载器\n008. 008_Mod Settings v0.2.28 for 2.50...zip — 必开核心：游戏设置内 MOD 参数菜单前置\n009. 009_Native Settings UI 1.97...zip — 必开核心：原生风格 MOD 设置界面\n010. 010_Unified Mod Settings 28308 2.8...rar — 推荐前置：统一整合各 MOD 设置菜单\n011. 011_Equipment-EX 6945 1.2.10...zip — 推荐前置：多层自由穿衣与衣橱槽位扩展\n012. 012_Audioware 12001 1.11.0...zip — 推荐前置：自定义音频播放前置框架\n013. 013_VendorsXL 19679 2.2.0...zip — 推荐前置：自定义商店与商贩扩展框架\n014. 014_BrowserExtensionFramework-10038-0-9-7...7z — 推荐前置：游戏内电脑浏览器网页扩展前置\n015 ~ 363. 新增武器/战斗/任务/恋爱合集（共 349 款） — 含海量新增不朽武器、义体战斗、任务扩展、公寓养猫、恋爱互动与修复补丁（完整目录见网盘内附说明.txt）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_2.png",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_2.png"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/47787ef7ede6",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ev17h1skxYRvQK-q15GGqA1?pwd=enep#",
+    "size": "493.3 MB"
+  },
+  {
+    "id": "cyberpunk-2077-col-3",
+    "title": "赛博朋克 2077 大型综合 MOD 合集 3（共441款）",
+    "type": "collection",
+    "tags": [
+      "MOD合集",
+      "综合合集"
+    ],
+    "description": "【使用要点】\n· 目录共 441 个已编号压缩包（001 ~ 441，适配 v2.5），已清理不适用文件，100% 支持「一块Mod」直接导入。\n· 务必优先开启 001 ~ 015 号核心前置，其余 016 ~ 441 号可按需批量开启。\n\n【合集清单（序号 · 文件名 · 作用）】\n001. 001_CET 1.38.1 - Game version 2.5...zip — 必开核心：控制台与 Lua 脚本基础框架\n002. 002_RED4ext 2380 1.31.1...zip — 必开核心：原生 C++ 插件扩展加载器\n003. 003_redscript 1511 0.5.32...zip — 必开核心：脚本编译框架\n004. 004_ArchiveXL 4198 1.28.12...zip — 必开核心：动态资源扩展框架\n005. 005_TweakXL 4197 1.12.2...zip — 必开核心：游戏数值与记录动态修改框架\n006. 006_Codeware 7780 1.21.4...zip — 必开核心：脚本底层库与 UI 扩展核心前置\n007. 007_Input Loader v0.2.6 for 2.50...zip — 必开核心：自定义按键绑定加载器\n008. 008_Mod Settings v0.2.35 for 2.50...zip — 必开核心：游戏设置内 MOD 参数菜单前置\n009. 009_Native Settings UI 1.97...zip — 必开核心：原生风格 MOD 设置界面\n010. 010_Native Settings UI Side Menu Add-on...zip — 推荐前置：Native Settings UI 侧边栏扩展\n011. 011_Equipment-EX 6945 1.3.3...zip — 推荐前置：多层自由穿衣与衣橱槽位扩展\n012. 012_Audioware 12001 1.11.0...zip — 推荐前置：自定义音频播放前置框架\n013. 013_AudioXL 33442 0.11.0...zip — 推荐前置：音频资源扩展框架\n014. 014_VendorsXL 19679 2.2.0...zip — 推荐前置：自定义商店与商贩扩展框架\n015. 015_BrowserExtensionFramework...7z — 推荐前置：游戏内电脑浏览器网页扩展前置\n016 ~ 441. 综合玩法与沉浸扩展合集（共 426 款） — 涵盖全流程战斗、探索、画质、互动与海量细节修复（完整目录见网盘内附说明.txt）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_3.png",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/cp2077_col_3.png"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/32c6c08207d4",
+    "thunderLink": "https://pan.xunlei.com/s/VP7euy_OenYTg3ya0nOIb2zuA1?pwd=vxw7#",
+    "size": "643.4 MB"
+  }
+]

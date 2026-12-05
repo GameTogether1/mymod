@@ -1,56 +1,219 @@
 [
-    {
-        "id": "KLEMNL",
-        "title": "克莱尔猫女郎",
-        "description": "克莱尔猫女郎套装",
-        "previewImage": "https://pic1.imgdb.cn/item/69d09f2653a4002eed6ab3fb.webp",
-        "images": [
-            "https://pic1.imgdb.cn/item/69d09f2653a4002eed6ab3fc.webp",
-            "https://pic1.imgdb.cn/item/69d09f2653a4002eed6ab3fd.webp",
-            "https://pic1.imgdb.cn/item/69d09f2653a4002eed6ab3fa.webp",
-            "https://pic1.imgdb.cn/item/69d09f2653a4002eed6ab3fb.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/f149576b4a79",
-        "thunderLink": "https://pan.xunlei.com/s/VOpLvYWSzXfrztjY9e5pgpu-A1?pwd=uvnn#"
-    },
-    {
-        "id": "KLEXXCS",
-        "title": "克莱尔形象重塑",
-        "description": "克莱尔果体形象",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KLEXXCS2.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KLEXXCS1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KLEXXCS2.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KLEXXCS3.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KLEXXCS4.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/KLEXXCS5.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/ab29e2c1c672",
-        "thunderLink": "https://pan.xunlei.com/s/VOpM2W03M--rwZqTv4ktyT3DA1?pwd=qz9b#"
-    },
-{
-        "id": "WXDY",
-        "title": "无限弹药",
-        "description": "无限弹药，如图",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RE2WXDY1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/RE2WXDY1.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/44eeaa5300b2",
-        "thunderLink": "https://pan.xunlei.com/s/VOpM4EMm1dbZnLMsDcncp7jUA1?pwd=j5sg#"
-    },
-    {
-        "id": "WLZC",
-        "title": "亡灵之城",
-        "description": "难度加大，僵尸更多",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/WLZC1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/WLZC1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/WLZC2.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/WLZC3.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/WLZC4.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/6ac68fa860a0",
-        "thunderLink": "https://pan.xunlei.com/s/VOpM4i4-j72wcc_pbP_Lf1NfA1?pwd=xdxz#"
-    }
+  {
+    "id": "resident-evil-2-reframework",
+    "title": "REFramework 核心前置引擎（生化危机2：重制版）",
+    "type": "engine",
+    "size": "4.7 MB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "文件：REFramework-1097-Nightly639-1710347183.rar\n\n【作用与安装说明】\nRE 引擎核心前置框架（含 dinput8.dll），负责解锁松散文件读取、支持脚本类 MOD（血条、伤害数字等）与防止游戏崩溃。\n建议最先导入「一块Mod」并保持开启，进入游戏后按 Insert 键可呼出菜单。\n\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-2-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-2-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/0b5e1d0e94a6",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e__PB1skxYRvQK-q0jqmoA1"
+  },
+  {
+    "id": "resident-evil-2-mod-2",
+    "title": "Claire - Sexy Sheriff",
+    "type": "standalone",
+    "size": "265.6 MB",
+    "tags": [
+      "角色服装",
+      "RT次世代"
+    ],
+    "description": "1. 文件夹：Claire - Sexy Sheriff\n- 压缩包：Claire Sexy Sheriff (RT) 2648 2.0 2026-08-19T03-56Z viqjfCMPy.rar\n- 作用：克莱尔「性感警长」服装外观（RT 次世代版，v2.0）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_1_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_1_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_1_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_1_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/bf2a03da16b8",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_KcNGethQMstx-AXrSxyA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-3",
+    "title": "Claire Redfield Sporty",
+    "type": "standalone",
+    "size": "75.5 MB",
+    "tags": [
+      "角色服装",
+      "RT次世代"
+    ],
+    "description": "2. 文件夹：Claire Redfield Sporty\n- 压缩包：Claire Sporty (RT) 3106 1.0 2026-10-27T12-59Z mD3w9SnUK.rar\n- 作用：克莱尔「运动风」服装外观（RT 次世代版）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_2_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_2_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_2_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_2_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/7529006b6cc5",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_O_krLDExBpEz1H0xDnwA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-4",
+    "title": "Claire Sexy Cowgirl",
+    "type": "standalone",
+    "size": "102.1 MB",
+    "tags": [
+      "角色服装",
+      "RT次世代"
+    ],
+    "description": "3. 文件夹：Claire Sexy Cowgirl\n- 压缩包：Claire Sexy Cowgirl 3121 1.0 2026-11-01T16-10Z ic1GLx05r.rar\n- 作用：克莱尔「性感牛仔女郎」服装外观。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_3_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_3_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_3_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_3_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/7edbbddc9136",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_MmgoNBcXiwyfnBTT-vHA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-5",
+    "title": "Claire Wild baby",
+    "type": "standalone",
+    "size": "35.7 MB",
+    "tags": [
+      "角色服装",
+      "RT次世代"
+    ],
+    "description": "4. 文件夹：Claire Wild baby\n- 压缩包：Claire Wild Baby (RT)-2426-1-0-1781033808.zip\n- 作用：克莱尔「狂野宝贝」清凉服装外观（RT 次世代版）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_4_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_4_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_4_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_4_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/145e7ea14ddc",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_Slda_Hy93Fk6eRwBtklA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-6",
+    "title": "Mommy Claire NUDE with jiggle physics",
+    "type": "standalone",
+    "size": "45.6 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "RT次世代"
+    ],
+    "description": "5. 文件夹：Mommy Claire NUDE with jiggle physics\n- 压缩包：Mommy Claire (Jiggle physics)-2221-2-0-1780154394.zip\n- 作用：克莱尔清凉身材外观，带物理抖动效果（v2.0）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_5_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_5_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_5_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_5_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/a191e4ff0021",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_QX3XbCzDXPPCXq3cTY8A1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-7",
+    "title": "Nude Ragged Claire Redfield",
+    "type": "standalone",
+    "size": "35.8 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "RT次世代"
+    ],
+    "description": "6. 文件夹：Nude Ragged Claire Redfield\n- 压缩包：Ragged Claire Redfield (RT) 2456 1.1 2026-09-11T13-43Z xPWfFIqYv.zip\n- 作用：克莱尔「战损破衣」清凉外观（RT 次世代版）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_6_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_6_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_6_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_6_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/3a86c205944b",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_UHeoNBcXiwyfnBTT6KiA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-8",
+    "title": "Partially nude skeleton bikini for Claire",
+    "type": "standalone",
+    "size": "37.6 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "RT次世代"
+    ],
+    "description": "7. 文件夹：Partially nude skeleton bikini for Claire\n- 压缩包：Skulls Bikini Nude (RT) 2975 1.0 2026-10-11T16-56Z sgYT75u1y.zip\n- 作用：克莱尔「骷髅比基尼」清凉外观（RT 次世代版）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_7_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_7_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_7_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_7_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/f8dc560b9e96",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_VmMQee6p1tF0S91840GA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-9",
+    "title": "Stellar Blade Aqua Pearl",
+    "type": "standalone",
+    "size": "72.5 MB",
+    "tags": [
+      "角色服装",
+      "RT次世代"
+    ],
+    "description": "8. 文件夹：Stellar Blade Aqua Pearl\n- 压缩包：Stellar Blade Aqua Pearl (RT) 3021 1.2 2026-10-27T14-50Z 8HE1dQ2JD.rar\n- 作用：《剑星》联动款「碧海珍珠」服装外观（RT 次世代版）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_8_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_8_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_8_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_8_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/bfc31532d37b",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_XD4qGhLJCWmpGm06OB-A1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  },
+  {
+    "id": "resident-evil-2-mod-10",
+    "title": "SUPERE CLAIRE HOT ULTRA",
+    "type": "standalone",
+    "size": "90.5 MB",
+    "tags": [
+      "角色服装",
+      "形象重塑",
+      "RT次世代"
+    ],
+    "description": "9. 文件夹：SUPERE CLAIRE HOT ULTRA\n- 压缩包：SUPERE CLAIRE HOT ULTRA RT 2157 1.5-BETA-RT 2026-06-14T16-53Z GKlXZfmju.zip\n- 作用：克莱尔「超级火辣」重塑外观（RT 次世代版）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-1097-Nightly639-1710347183.rar\n   - 作用：RE 引擎核心前置（含 dinput8.dll），负责解锁松散文件读取与防崩溃。建议最先导入「一块Mod」并开启（进游戏按 Insert 键可呼出菜单）。\n2. 版本兼容提醒（非常重要）：\n   - 本目录绝大多数服装标注了 `(RT)`，代表适用于 **DX12 次世代光追版（RT 版）**。如果你玩的是旧版 DX11 游戏，RT 版 MOD 会出现模型错乱或闪退，请确认游戏版本一致。\n3. 冲突提醒：\n   - 以下 9 套全部为「克莱尔 (Claire)」的外观服装替换，**每次只开启 1 套**，同时开启多套会互相覆盖冲突！\n   - 每个子文件夹里附带的 `.webp` 是效果图预览，直接双击看图挑选即可，导入一块Mod时只需选里面的 `.zip` / `.rar` 压缩包。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_9_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-2/residentevil2_9_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/28fdb447dc40",
+    "thunderLink": "https://pan.xunlei.com/s/VP7e_Z-0_ZDiKpNPYNMwxFrdA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机2：重制版）"
+    ]
+  }
 ]

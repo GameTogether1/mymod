@@ -1,32 +1,60 @@
 [
-    {
-        "id": "ZSMZ",
-        "title": "招式模组",
-        "description": "大忍者刀、野之间棒、流星拳、圣军械库、血饥长矛、立风、暗月戒指、天裂者、神之诅咒",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ2.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ4.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ5.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ3.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/5b80ee8a5a52",
-        "thunderLink": "https://pan.xunlei.com/s/VOpNqknglr43Zj2Ep3a-guQNA1?pwd=vzkn#"
-    },
-    {
-        "id": "QJSMZ",
-        "title": "全解锁模组",
-        "description": "地图,地标,任务全开",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ2.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ4.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ5.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/ZSMZ3.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/5b80ee8a5a52",
-        "thunderLink": "https://pan.xunlei.com/s/VOpNqknglr43Zj2Ep3a-guQNA1?pwd=vzkn#"
-    }
+  {
+    "id": "elden-ring-modengine2",
+    "title": "ModEngine 2 核心前置引擎（艾尔登法环）",
+    "type": "engine",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "《艾尔登法环》必装核心前置引擎（ModEngine 2），负责加载 `ELDEN RING\\Game\\mod\\` 下的所有外观/武器/参数模组。\n\n【使用方法】\n1. 先导入并开启本前置引擎，再开启其他合集或独立 MOD；\n2. 开启后在「一块游戏盒子」点击右上角「启动游戏」，会自动通过 `modengine2_launcher.exe` 注入启动。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/elden-ring-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/elden-ring-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/37858f2c8b55",
+    "thunderLink": "https://pan.xunlei.com/s/VP7gRUzfB6PCvSjLrQdJXGTGA1?pwd=n3p3#",
+    "version": "v2.1.0.0"
+  },
+  {
+    "id": "elden-ring-col-1",
+    "title": "艾尔登法环 MOD合集 1 · EldenBoobs（15款，含 ModEngine2 前置）",
+    "type": "collection",
+    "size": "1004.1 MB",
+    "tags": [
+      "MOD合集",
+      "含前置",
+      "角色美化"
+    ],
+    "description": "【使用要点】\n· 合集已自带核心前置 ModEngine 2（01号），导入「一块Mod」后请优先开启 01 号前置并离线游玩（自动部署至 Game\\mod\\）。\n· 共 15 个独立编号子文件夹（内含压缩包 + 预览图），替换同一角色/护甲/武器的外观请勿同时多开。\n\n【合集清单（序号 · 文件名 · 作用）】\n01. 01_ModEngine-2.1.0.0-win64.zip — 必开核心前置：ModEngine 2 底层加载框架\n02. 02_2B-2121-1-00-1661038097.rar — 尼尔 2B 角色清凉外观替换\n03. 03_ABNB Skin Replacer for Young Female Musclular Body...zip — 女性体型与基础皮肤材质重塑（ABNB）\n04. 04_Ahegao Uchigatana-2576-1-1669235444.zip — 打刀趣味外观替换\n05. 05_Choosable EBB for merging 1.4...zip — 可选 EBB 身材合并版基础体型\n06. 06_Black Body All Glow Colors-626-1-1...7z — 灵马托雷特炫彩发光外观（Chroma Torrent）\n07. 07_Fatalis Alpha-1604-1-0...rar — 怪物猎人黑龙 α 护甲外观\n08. 08_Fatalis Beta-1581-1-1...rar — 怪物猎人黑龙 β 护甲外观\n09. 09_Goth Melina... — 哥特风梅琳娜角色外观美化\n10 ~ 15. 其余角色服装/护甲/体型美化（共 6 款） — 均按编号独立打包并附带预览图，完整清单见网盘内附说明.txt",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/eldenring_col_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/eldenring_col_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/7dbf00ee6ebe",
+    "thunderLink": "https://pan.xunlei.com/s/VP7gPNv21skxYRvQK-q2YyglA1?pwd=htj2#",
+    "requires": [
+      "ModEngine 2 核心前置引擎（艾尔登法环）"
+    ]
+  },
+  {
+    "id": "elden-ring-col-2",
+    "title": "艾尔登法环 MOD合集 2 · Elden nude (NPCs)（16款）",
+    "type": "collection",
+    "size": "64.5 MB",
+    "tags": [
+      "MOD合集",
+      "NPC美化"
+    ],
+    "description": "【使用要点】\n· 本合集不含 ModEngine 2 前置，请先在本站《艾尔登法环》专区下载并开启 ModEngine 2，再导入本合集离线游玩。\n· 共 16 个女性 BOSS / NPC 清凉美化 MOD，按角色独立编号，不同角色可自由叠加开启。\n\n【合集清单（序号 · 文件名 · 作用）】\n01. 01_Dancer of Ranah Nude-6874-1-0...rar — 拉纳的舞娘 BOSS 美化外观\n02. 02_Rakshasa Nude (Main)-6871-1-0...rar — 罗刹 BOSS 美化外观\n03. 03_Dragon Priestess Nude (Standard)-6796-1-0...rar — 龙飨女巫芙劳莉萨克斯外观美化\n04. 04_EBB - Fia Nude-3797-1-0...rar — 死眠少女菲雅外观美化\n05. 05_EBB - Hyetta Nude-3795-1-0...rar — 海妲外观美化\n06. 06_EBB - Irina Nude-3826-1-1...rar — 伊蕾娜外观美化\n07. 07_Jolan Nude (Main)-6858-1-0...rar — 黑夜剑士约兰外观美化\n08. 08_Leda Nude (Main)-6831-1-0...rar — 针骑士蕾妲外观美化\n09. 09_Melina Nude (ABNB Evolved)-3815-2-0...rar — 梅琳娜外观美化（ABNB 进化版）\n10. 10_Millicent Nude RTX on... — 米莉森外观美化\n11 ~ 16. 其余 6 位女性 NPC/BOSS 外观美化 — 均按编号独立打包并附带预览图，完整清单见网盘内附说明.txt",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/eldenring_col_2.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/eldenring_col_2.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/55875fc90385",
+    "thunderLink": "https://pan.xunlei.com/s/VP7gPPwpB6PCvSjLrQdJVLwhA1?pwd=yguv#",
+    "requires": [
+      "ModEngine 2 核心前置引擎（艾尔登法环）"
+    ]
+  }
 ]

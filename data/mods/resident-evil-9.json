@@ -1,15 +1,270 @@
 [
-    {
-        "id": "GLS",
-        "title": "格蕾丝女学生",
-        "description": "学生装，多套配件",
-        "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GLS1.webp",
-        "images": [
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GLS1.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GLS2.webp",
-            "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/GLS3.webp"
-        ],
-        "quarkLink": "https://pan.quark.cn/s/d0b53d1672d1",
-        "thunderLink": "https://pan.xunlei.com/s/VOpMWFfLecbBOsU4SsBbDUCSA1?pwd=3693#"
-    }
+  {
+    "id": "resident-evil-9-reframework",
+    "title": "REFramework 核心前置引擎（生化危机9：安魂曲）",
+    "type": "engine",
+    "size": "12.5 MB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "文件：REFramework-13-Nightly01313-1774870406.zip\n\n【作用与安装说明】\nRE 引擎核心前置框架（含 dinput8.dll），负责解锁松散文件读取、支持脚本类 MOD（血条、伤害数字等）与防止游戏崩溃。\n建议最先导入「一块Mod」并保持开启，进入游戏后按 Insert 键可呼出菜单。\n\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-9-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/resident-evil-9-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/8720a11d5f6e",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewKG-TWcUlraIVyqHZhcRA1"
+  },
+  {
+    "id": "resident-evil-9-mod-2",
+    "title": "Deep V dress new",
+    "type": "standalone",
+    "size": "381.8 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "1. 文件夹：Deep V dress new\n- 主包：deep V dress version2-1457-1-0-1775147101.rar（深 V 礼服 v2 版）\n- 配套可选：Independent Grace Hair Strands - NG-1346-1-1774752228.zip（格蕾丝独立发丝优化补丁，可与多套服装搭配）\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_1_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_1_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_1_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_1_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/428b3565d58a",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ew0ZhNFEyrdPCD4JmJ6XJA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-3",
+    "title": "Grace Ashcroft - Maskini",
+    "type": "standalone",
+    "size": "134.5 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "2. 文件夹：Grace Ashcroft - Maskini\n- 压缩包：GAMS-975-1-2-1775195051.zip\n- 作用：格蕾丝「面罩比基尼 (Maskini)」清凉外观（FBI 服装槽位）。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_2_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_2_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/b36651c3da59",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ew2FMn46E5dVUy6XrnSLzA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-4",
+    "title": "Grace Secret Agent",
+    "type": "standalone",
+    "size": "32.4 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "3. 文件夹：Grace Secret Agent\n- 压缩包：Grace  Secret Agent-1160-1-0-1774196201.rar\n- 作用：格蕾丝「秘密特工」紧身作战服外观。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_3_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_3_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_3_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_3_3.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_3_4.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/7f74b096efa1",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ew3hI5sdJ-wMWF5v7WvntA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-5",
+    "title": "Grace Silent Hill Nurse",
+    "type": "standalone",
+    "size": "46.6 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "4. 文件夹：Grace Silent Hill Nurse\n- 压缩包：Silent Hill nurse-1156-1-0-1774181583.zip\n- 作用：格蕾丝《寂静岭》护士服外观。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_4_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_4_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_4_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_4_3.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_4_4.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/4dd7d5e8dadf",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ew5yjKaGTuLIO_BgS0zqHA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-6",
+    "title": "Grace The School Girl",
+    "type": "standalone",
+    "size": "124.3 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "5. 文件夹：Grace The School Girl（5 个文件，1 主包 + 4 补丁）\n- 主包必选：Grace The School Girl by Blabit-1373-v1-03-1775399853.rar（女大学生/学院风主包）\n- 可选补丁（按需叠加）：\n* Add Makeup（添加妆容）\n* Going Commando（无内裤）\n* Heels Black Alt（黑色高跟鞋替换）\n* Stockings Pack（丝袜扩展包）\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_5_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_5_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_5_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_5_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/544e792b95d0",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ew85WcpXrLQRx_pMIAScUA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-7",
+    "title": "Helena Douglas for FBI Grace",
+    "type": "standalone",
+    "size": "28.3 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "6. 文件夹：Helena Douglas for FBI Grace\n- 压缩包：Helena Douglas for FBI Grace-1458-V1-1775159838.zip\n- 作用：《死或生》海莲娜外观替换格蕾丝 FBI 服装。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_6_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_6_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_6_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_6_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/1adcf9edc410",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ew9mWH2JQeh2zNcBvNCEqA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-8",
+    "title": "Jill's suit from REVerse for Grace",
+    "type": "standalone",
+    "size": "211.3 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "7. 文件夹：Jill's suit from REVerse for Grace\n- 压缩包：Jill's Suit from ReVerse (Tactical Black MK2)-259-1-0-1774756296.zip\n- 作用：《生化危机 Re:Verse》吉尔黑色战术紧身衣替换格蕾丝服装。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_7_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_7_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_7_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_7_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/3dca248d37ff",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewBlgopdT6NFHhuJJ0sAzA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-9",
+    "title": "Mai outfit Grace FBI",
+    "type": "standalone",
+    "size": "54.0 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "8. 文件夹：Mai outfit Grace FBI\n- 压缩包：Mai outfit for FBI Grace with no tail-1266-v1-1774531495.zip\n- 作用：不知火舞服装（无尾版）替换格蕾丝 FBI 服装。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_8_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_8_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_8_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_8_3.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_8_4.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/5001ae3aa7ae",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewDkMXcDCELpmscYhbsOqA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-10",
+    "title": "Sexy dance night outfit for Grace with addons",
+    "type": "standalone",
+    "size": "117.8 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "9. 文件夹：Sexy dance night outfit for Grace with addons\n- 压缩包：Sexy dance night oufit-884-1-0-1-1773682253.zip\n- 作用：格蕾丝「性感夜店舞会装」外观。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_9_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_9_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_9_2.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_9_3.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/37191ca1f8a6",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewGDlWyCP2Gu0McFUXr2HA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-mod-11",
+    "title": "Sexy secret service outfit for Grace with addons",
+    "type": "standalone",
+    "size": "133.8 MB",
+    "tags": [
+      "角色服装",
+      "界面功能",
+      "画面替换"
+    ],
+    "description": "10. 文件夹：Sexy secret service outfit for Grace with addons\n- 压缩包：Sexy secret service outfit-728-1-1-0-1773670656.zip\n- 作用：格蕾丝「性感特勤局制服」外观。\n\n【通用安装提示】\n【使用前必看】\n1. 必备前置框架（根目录）：\n   - 文件：REFramework-13-Nightly01313-1774870406.zip\n   - 作用：《生化危机 9》必装核心前置！在一块Mod中开启后会自动启用 `pak_mods/` 目录加载，所有 `.pak` 服装才能生效。\n2. 游戏版本兼容提醒：\n   - 推荐使用 **Build 22277314 (v1.1.2.0)** 版本配合本目录的 `REFramework Nightly01313`，最稳定无报错。\n3. 冲突提醒：\n   - 以下 10 个文件夹全部为女主角「格蕾丝 (Grace Ashcroft)」的服装外观替换，**每次只开启 1 套服装主包**，切勿多套同时打开！",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_10_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_10_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/residentevil9_10_2.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/6306a2cae38d",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewIdx8ny-fOep32e7IBCWA1",
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ]
+  },
+  {
+    "id": "resident-evil-9-col-1",
+    "title": "生化危机 9：安魂曲 · 103合1 精选合集（Rev.5，含 REFramework）",
+    "type": "collection",
+    "size": "5.24 GB",
+    "tags": [
+      "MOD合集",
+      "含前置",
+      "角色外观"
+    ],
+    "requires": [
+      "REFramework 核心前置引擎（生化危机9：安魂曲）"
+    ],
+    "description": "【使用要点】\n· 合集已自带核心前置 REFramework（001号），导入「一块Mod」后务必优先开启 001 号，否则 pak_mods/ 服装与脚本均不会加载。\n· 共 103 个已编号压缩包（均附同名预览图），替换同一角色外观、同一武器或同逻辑脚本的 MOD 请勿多开。\n\n【合集清单（序号 · 文件名 · 作用）】\n001. 001_REFramework-13-Nightly01313...zip — 必开核心前置：RE 引擎底层框架与脚本菜单\n002. 002__ScriptCore-44-1-2-06...7z — 核心脚本依赖库，供各类玩法机制 MOD 调用\n003. 003_advertising board-1434-1-0...rar — 场景广告牌贴图替换\n004. 004_SamuraiEdge - SS M232 (Grace)...zip — 格蕾丝武器替换为武士之刃 Albert 01R\n005. 005_Alyssa Thick - Short Jacket...rar — 艾丽莎短夹克身材美化外观\n006. 006_Ammo Pickup VFX Icons Alt Colors...zip — 弹药拾取光效与图标配色优化\n007. 007_Ashley Graham NSFW Vending Machines...zip — 场景自动售货机高清贴图替换\n008. 008_Ashley Graham Steroids (NSFW)... — 道具与贴图高清美化替换\n009 ~ 103. 其余 95 款精选角色服装/武器/材质/玩法 MOD — 均按编号打包并附预览图，完整清单见网盘内附说明.txt",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/re9_col_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/resident-evil-9/re9_col_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/0d97f991e8e4",
+    "thunderLink": "https://pan.xunlei.com/s/VP7jqOXJMdRNywbsuVS1q9WnA1?pwd=jp6z#"
+  }
 ]

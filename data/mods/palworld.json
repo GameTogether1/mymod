@@ -1,0 +1,20 @@
+[
+  {
+    "id": "palworld-col-1",
+    "title": "幻兽帕鲁 · 206合1 全汉化整合包（v1.0.3，含 UE4SS）",
+    "type": "collection",
+    "size": "2.00 GB",
+    "tags": [
+      "MOD合集",
+      "全汉化",
+      "含前置"
+    ],
+    "description": "【使用要点】\n· 压缩包 幻兽帕鲁200+模组整合包_v1.0.3...zip（约 2.04 GB），直导「一块Mod」自动拆分为 206 个全汉化独立 MOD（适配 v1.0.3）。\n· 先开 01、02 核心前置；避坑：【建造】更快的建筑放置「帕鲁研究台」时易闪退，建造前请临时关闭；同槽位主角外观单选。\n\n【核心 MOD 简明清单（序号 · 模组名 · 作用）】\n01. 【前置】UE4SS-Palworld — 必开核心脚本框架，供所有功能与逻辑类 MOD 调用\n02. 【前置】帕尔模式 — 必备配套前置模组，建议与 UE4SS 同开\n03. 【优化】反浪费系统 — 防止资源与物资损耗浪费，提升基地运作效率\n04. 【通用】可制作世界之树圣水 — 解锁世界之树圣水配方，方便后期养成\n05. 【建造】更快的建筑 — 大幅加快基地建筑建造速度（放帕鲁研究台前先关，建完再开）\n06. 【美化】2B 模组 — 将主角外观替换为《尼尔》2B（同槽位外观单选）\n07. 【美化】活力女装 / 黑金运动装 — 时尚休闲与运动风格角色服装（同槽位单选）\n08. 【美化】无裙装 / 珍珠服装 / 海滩泳装 — 清凉性感角色外观替换（同槽位单选）\n09. 【其余 190+ 全汉化模组】 — 涵盖各类帕鲁美化、基地自动化、负重背包与战斗便利优化（导入后自动带中文名显示）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/palworld_col_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/palworld_col_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/2816fc739689",
+    "thunderLink": "https://pan.xunlei.com/s/VP7gQPgHK4uSxlqDfnImzrsAA1?pwd=bv3y#"
+  }
+]

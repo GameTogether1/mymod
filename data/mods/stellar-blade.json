@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "stellar-blade-eng-29",
+    "title": "前置-动画工具（ATOOL）",
+    "type": "engine",
+    "size": "14.1 MB",
+    "tags": [
+      "可选前置",
+      "动画工具"
+    ],
+    "description": "《剑星》动画与拍照辅助工具前置（ATOOL），仅在游玩动作/拍照类 MOD 时需要开启。\n\n包含文件：HD-ATOOL-k3-1662-6-1-1769772464.zip",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_28_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_28_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#"
+  },
+  {
+    "id": "stellar-blade-eng-30",
+    "title": "前置-CNS定制纳米服系统",
+    "type": "engine",
+    "size": "7.9 MB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "《剑星》定制纳米服换装菜单系统（必装），所有标有 CNS 的独立服装均依赖此框架。安装开启后进入游戏按 N 键即可随时呼出换装菜单，服装互不冲突！\n\n包含文件：CustomNanosuitSystem-1496-2-2-1771093897.zip",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_29_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_29_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#"
+  },
+  {
+    "id": "stellar-blade-eng-31",
+    "title": "前置-UE4SS 4.0 for Stellar Blade",
+    "type": "engine",
+    "size": "8.9 MB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "《剑星》核心脚本前置框架（必装），用于加载 CNS 换装系统及其他脚本类 MOD。请最先导入「一块Mod」并保持开启。\n\n包含文件：UE4SS 4.0.0 R3 For Stellar Blade 26123051 4200 3 2026-11-23T15-08Z gTBuWfaCG.zip",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_30_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_30_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#"
+  },
+  {
+    "id": "stellar-blade-mod-2",
+    "title": "暗黑女孩-CNS",
+    "type": "standalone",
+    "size": "128.8 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "Holiday Bunny / Holiday Rabbit 双款兔女郎合集\n\n包含文件：ALL-IN-ONE - Holiday Bunny-2405-1-5-1777718309.zip / ALL-IN-ONE - Holiday Rabbit-2405-1-5-1777718296.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_1_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_1_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-3",
+    "title": "棒球运动员伊芙-CNS",
+    "type": "standalone",
+    "size": "56.7 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "棒球少女伊芙（选 `CNS Compatible` 版 + 可选棒球棒武器 `Baseball Bat Add on`）\n\n包含文件：Baseball Bat Add on-1313-1-0-1752284419.zip / Baseball Player Eve (CNS Compatible)-1313-1-1-1754261980.zip / Baseball Player Eve-1313-1-0-1752284260.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_2_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_2_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-4",
+    "title": "爆炸与冲击套装-CNS",
+    "type": "standalone",
+    "size": "363.8 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "选 `Boom and Shock Outfit (CNS)`\n\n包含文件：Boom and Shock Outfit (CNS)-1698-1-2-8-1756039964.zip / Boom and Shock Outfit - Base (Replacer)-1698-1-2-8-1756040053.zip / Boom and Shock Outfit - Thick (Replacer)-1698-1-2-8-1756040130.zip 等共 4 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_3_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_3_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-5",
+    "title": "充满活力的护士制服-CNS",
+    "type": "standalone",
+    "size": "40.3 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "活力护士服\n\n包含文件：Hushifu_CNS2.0-1265-2-0-1757479042.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_4_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_4_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-6",
+    "title": "迪亚·埃利亚斯-CNS",
+    "type": "standalone",
+    "size": "29.0 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "伊芙 - 迪亚·埃利亚斯角色装\n\n包含文件：Eve - Dia Elias-2761-1-1-1770302340.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_5_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_5_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-7",
+    "title": "定制性感盔甲套装-CNS",
+    "type": "standalone",
+    "size": "457.8 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "包含文件：All in One - CNS Version-533-6-0-1770964728.zip / All in One - CNS Version-533-6-0-1770965905.zip / ArmorOutfit-NoStockings-1682-1-1-1753778941.zip 等共 20 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_6_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_6_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-8",
+    "title": "都市无限-CNS",
+    "type": "standalone",
+    "size": "59.3 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "都市时尚装\n\n包含文件：Urban Infinite-2688-1-0-1768524004.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_7_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_7_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-9",
+    "title": "恶魔-CNS",
+    "type": "standalone",
+    "size": "33.7 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "恶魔主题清凉装\n\n包含文件：devil cns-2134-1-0-1758623561.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_8_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_8_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-10",
+    "title": "粉色连体衣-CNS",
+    "type": "standalone",
+    "size": "53.8 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "CutePinkKitty / 粉白连体衣\n\n包含文件：CutePinkKitty-1591-1-0-1753423388.zip / Pink Bodysuit-1591-1-0-1753264052.zip / White Bodysuit-1591-1-0-1753264079.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_9_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_9_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-11",
+    "title": "改良型连体服-CNS",
+    "type": "standalone",
+    "size": "28.1 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "选 `Neurolink Suit CNS`\n\n包含文件：Neurolink Suit CNS-1595-1-2-1753330522.7z / Neurolink Suit-1595-1-2-1753330456.7z\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_10_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_10_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-12",
+    "title": "黑珍珠重塑全模块化-CNS",
+    "type": "standalone",
+    "size": "345.3 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "Black Pearl 重塑版（V2 与原版二选一）\n\n包含文件：ALL-IN-ONE - Black Pearl V2-2866-1-3-1775914260.zip / ALL-IN-ONE - Black Pearl-2866-1-3-1775914234.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_11_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_11_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-13",
+    "title": "红色激情-CNS",
+    "type": "standalone",
+    "size": "2.5 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "选 `Red Passion for CNS`\n\n包含文件：Red Passion - Curvier Bods with Open Curtain-1669-1-0-1753626229.7z / Red Passion for CNS-1669-1-0-1753635616.7z\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_12_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_12_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-14",
+    "title": "皇家卫队套装 -CNS",
+    "type": "standalone",
+    "size": "149.0 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "推荐选 `Revealing royalgurad suit CNS`（其余 4 个为普通替装变体）\n\n包含文件：Revealing royalgurad suit CNS-1221-1-0-1753967785.zip / Revealing royalgurad suit Cpanties with cape-1221-1-0-1753967735.zip / Revealing royalgurad suit Cpanties-1221-1-0-1753967670.zip 等共 5 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_13_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_13_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-15",
+    "title": "火热温泉-CNS",
+    "type": "standalone",
+    "size": "40.6 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《第一后裔》维莎温泉泳装\n\n包含文件：(TFD) Viessa Hot Springs (CNS) - Eve-286-2-1-1760194572.rar\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_14_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_14_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-16",
+    "title": "夹克丝袜套-CNS",
+    "type": "standalone",
+    "size": "26.8 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "荒原冒险家/探索者短裤丝袜版\n\n包含文件：Shorts Version Wasteland Adventurer And Explorer-3069-1-1777906947.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_15_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_15_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-17",
+    "title": "假日穿着-CNS",
+    "type": "standalone",
+    "size": "40.9 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "日常假日休闲装\n\n包含文件：dw cns-2374-1-1-1762160189.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_16_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_16_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-18",
+    "title": "紧身胸衣-CNS",
+    "type": "standalone",
+    "size": "150.7 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "选 `Minervha Mystique - CNS`\n\n包含文件：Minervha Mystique - CNS-1695-v1-1-1753888522.rar / Minervha Mystique - Diving suit replacement-1695-v1-2-1753888566.rar\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_17_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_17_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-19",
+    "title": "紧身胸衣和束身衣-CNS",
+    "type": "standalone",
+    "size": "172.3 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "束身衣合集\n\n包含文件：CNS Compatible-2656-1-0-1767557890.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_18_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_18_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-20",
+    "title": "劲爆的假日兔",
+    "type": "standalone",
+    "size": "27.8 MB",
+    "tags": [
+      "伊芙服装"
+    ],
+    "description": "普通替装（主包 `MRRabbit` + 配色/深色鞋变体选 1）\n\n包含文件：Darker Shoes-226-1-0-1749994400.rar / Light Alt Bunny with Dark Shoes-226-1-1-1749994598.rar / Light Bunny with Dark Shoes-226-1-1-1749994707.rar 等共 6 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_19_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_19_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#"
+  },
+  {
+    "id": "stellar-blade-mod-21",
+    "title": "可爱比基尼 - CNS",
+    "type": "standalone",
+    "size": "56.8 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "选 `CuteBikini_CNS`\n\n包含文件：CuteBikini v1.2-1459-v1-2-1752885967.zip / CuteBikini_CNS-1459-v1-2-1752908189.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_20_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_20_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-22",
+    "title": "可脱外套-CNS",
+    "type": "standalone",
+    "size": "339.2 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "包含文件：All in One - CNS Version-533-6-0-1770965905.zip / Base Version - Custom Skin and High Cut-533-5-0-1767220781.zip / Base Version - Custom Skin-533-3-0-1751837315.zip 等共 16 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_21_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_21_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-23",
+    "title": "克劳斯小姐的比基尼 - CNS",
+    "type": "standalone",
+    "size": "247.2 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "圣诞比基尼（推荐选新版 `BikiniCNS v1.3` 或带丝袜/白肤 CNS 版）\n\n包含文件：Bikini Replace Santa Dress-1624-v1-2-1753693394.zip / BikiniCNS-1624-v1-3-1766786805.rar / CNS_Bikini_PaleSkin-1624-v1-2-1753693493.zip 等共 8 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_22_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_22_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-24",
+    "title": "连体丝袜-CNS",
+    "type": "standalone",
+    "size": "337.1 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "直接选 `Bodystocking CNS`，其余为普通替装\n\n包含文件：Bodystocking CNS-1690-1-0-1753791896.zip / Bodystocking1-1-1690-1-0-1753791500.zip / Bodystocking1-1690-1-0-1753791474.zip 等共 7 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_23_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_23_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-25",
+    "title": "另类哥特迷你套装-CNS",
+    "type": "standalone",
+    "size": "142.4 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "哥特迷你裙套装\n\n包含文件：CNS Compatible-2720-1-0-1769042127.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_24_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_24_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-26",
+    "title": "牛仔裙-CNS",
+    "type": "standalone",
+    "size": "63.6 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "短款牛仔裙\n\n包含文件：Denim skirt-2147-1-0-1758801116.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_25_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_25_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-27",
+    "title": "女神异闻录3埃癸斯服装-CNS",
+    "type": "standalone",
+    "size": "4.7 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《女神异闻录 3》埃癸斯战衣（2 款臂章版选 1）\n\n包含文件：Aigis Outfit Mod (CNS Support)-1749-1-2-1754502162.rar / Aigis Outfit Mod (CNS Support. Reload Armband)-1749-1-2-1754502059.rar\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_26_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_26_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-28",
+    "title": "皮肤套装-CNS",
+    "type": "standalone",
+    "size": "183.4 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "选 `YoRHafy - Skin Suit (CNS version)` 或 Nude 版，可搭配长马尾碰撞修复 `Long ponytail collision fix`\n\n包含文件：Long ponytail collision fix-1303-1-0-1752869748.7z / Skin Suit - YoRHa Edition Matte - No Cuffs Spine-1303-1-3-1752400068.7z / Skin Suit - YoRHa Edition Matte - No Cuffs-1303-1-3-1752399390.7z 等共 10 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_27_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_27_1.webp",
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_27_2.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-32",
+    "title": "拳皇套装-CNS",
+    "type": "standalone",
+    "size": "56.2 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《拳皇》安琪儿（选 `CNS Version`）\n\n包含文件：Angel (No Jacket)-1548-1-2-1756682428.rar / Angel-1548-1-2-1758860984.rar / CNS Version-1548-1-3-1758860889.rar\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_31_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_31_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-33",
+    "title": "赛博兔女郎-CNS",
+    "type": "standalone",
+    "size": "390.7 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "直接选最新版 `CNS Cyber Bunny ... v1.7`（旧版 v1.2~v1.6 不用导）\n\n包含文件：CNS Cyber Bunny - No Stockings Configurable v1.2-1628-1-2-1753567645.zip / CNS Cyber Bunny - No Stockings Configurable v1.3-1628-1-3-1753614264.zip / CNS Cyber Bunny - No Stockings Configurable v1.4-1628-1-4-1753709057.zip 等共 11 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_32_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_32_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-34",
+    "title": "沙滩泳衣-CNS",
+    "type": "standalone",
+    "size": "49.7 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "伊芙沙滩泳衣\n\n包含文件：Eve XRX Beachwear CNS-2754-1-0-1769841789.rar\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_33_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_33_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-35",
+    "title": "噬神者艾丽莎-CNS",
+    "type": "standalone",
+    "size": "54.5 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《噬神者》艾丽莎服装\n\n包含文件：Alisa Outfit - CNS-326-1-1-1754035678.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_34_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_34_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-36",
+    "title": "兔女郎-CNS",
+    "type": "standalone",
+    "size": "46.1 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "经典兔女郎装\n\n包含文件：BUNNY CNS-2353-1-1-1761474743.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_35_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_35_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-37",
+    "title": "完美新娘-CNS",
+    "type": "standalone",
+    "size": "175.4 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "纯白婚纱新娘装\n\n包含文件：SFW_PerfectBride_V2_CNS_tomst2975-1725-2-0-1755407796.rar\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_36_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_36_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-38",
+    "title": "纹身的性感女孩-CNS",
+    "type": "standalone",
+    "size": "294.0 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "推荐选最新版 `CNS-A_SEXY_GIRL_controllable_version v3.0`（支持部位开关）\n\n包含文件：A sexy girl with tank shorts heels womb tattoo-910-2-1-1751006204.zip / A sexy girl with tank shorts heels-910-2-1-1-1751006926.zip / A version compatible with mod618 pale skin-910-2-4-1751182207.zip 等共 4 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_37_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_37_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-39",
+    "title": "无背连体衣 - CNS",
+    "type": "standalone",
+    "size": "665.9 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "21 个包中直接选 `All Colors CNS`（全色合集），无需逐个导单色包\n\n包含文件：All Colors CNS-1016-v1-2-1753424183.zip / BacklessBodysuit-1016-v1-1751307965.zip / Black 7th v2-1016-v1-1751463152.zip 等共 21 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_38_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_38_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-40",
+    "title": "夏日天堂-CNS",
+    "type": "standalone",
+    "size": "71.6 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "选 `CNS Summer Paradise Skin v1.5`\n\n包含文件：CNS Summer Paradise Skin-1626-1-5-1760324704.zip / Eve x Ines Summer Paradise skin-1626-1-1-1753534669.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_39_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_39_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-41",
+    "title": "伊芙连衣裙-CNS",
+    "type": "standalone",
+    "size": "157.1 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "推荐选 `Iberis Dress CNS`\n\n包含文件：Iberis Dress CNS-1378-1-4-1753858930.zip / Iberis Dress default with panties-1378-1-4-1753855769.zip / Iberis Dress shorter and no thighhighs-1378-1-4-1753855862.zip 等共 4 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_40_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_40_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-42",
+    "title": "渔网连体衣-CNS",
+    "type": "standalone",
+    "size": "178.3 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "仲夏小红帽渔网丰满版（选新版 `v1-2`）\n\n包含文件：Fishnet midsummer redhood curvy-1226-1-0-1753420286.zip / Fishnet midsummer redhood curvy-1226-1-2-1753594373.zip / Fishnet midsummer redhood-1226-1-3-1752119122.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_41_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_41_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-43",
+    "title": "月兔套装-CNS",
+    "type": "standalone",
+    "size": "67.2 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "推荐选 `Moon Rabbit (CNS Compatible) 1.3`\n\n包含文件：Moon Rabbit (CNS Compatible) 1.3-1092-1-3-1754253531.zip / Moon Rabbit (Crimson Wings)-1092-1-0-1751598362.zip / Moon Rabbit (Fluffy Bear) 1.2-1092-1-2-1751670773.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_42_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_42_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-44",
+    "title": "重生刺客-CNS",
+    "type": "standalone",
+    "size": "53.5 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《第一后裔》维莎刺客装\n\n包含文件：Viessa Assassin (CNS)-2902-1-1-1773545222.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_43_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_43_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-45",
+    "title": "A2 露脐装",
+    "type": "standalone",
+    "size": "45.3 MB",
+    "tags": [
+      "清凉外观"
+    ],
+    "description": "9 种丰满度体型（Default ~ EXTRA Deluxe）任选 1 个 + 可选油光补丁（Oil Addon / Oil Plus）\n\n包含文件：Midriff - Busty-1312-v1-0-1752282444.zip / Midriff - Caked Up-1312-v1-0-1752282384.zip / Midriff - Deluxe Thicc-1312-v1-0-1752348876.zip 等共 11 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_44_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_44_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#"
+  },
+  {
+    "id": "stellar-blade-mod-46",
+    "title": "Akali_ahuang_CNS",
+    "type": "standalone",
+    "size": "70.5 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《英雄联盟》阿卡丽外观\n\n包含文件：Akali_ahuang_CNS-1594-1-0-1-1753274417.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_45_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_45_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-47",
+    "title": "Albion Administrative Support Outfit-CNS",
+    "type": "standalone",
+    "size": "43.9 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《第一后裔》阿尔比恩行政支援装\n\n包含文件：AlbionSupport_v1.2 3259 v1.2 2026-11-06T18-34Z rNVRDZhui.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_46_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_46_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-48",
+    "title": "Arcana-CNS",
+    "type": "standalone",
+    "size": "99.5 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "阿尔卡纳主题服装\n\n包含文件：Arcana-2571-1-0-1765594593.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_47_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_47_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-49",
+    "title": "BP Apron",
+    "type": "standalone",
+    "size": "22.2 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "围裙装（推荐选 `CNS BP Apron 1.25`）\n\n包含文件：BP Apron 1.2 3718 1.2 2026-09-03T15-03Z QZzlX20uc.zip / CNS BP Apron 1.25 3718 1.25 2026-09-07T19-58Z gTBuWfJ9W.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_48_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_48_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-50",
+    "title": "BP Cooling suit",
+    "type": "standalone",
+    "size": "60.8 MB",
+    "tags": [
+      "伊芙服装"
+    ],
+    "description": "散热服 3.0 + 配套马尾 `Cooling Suit_PonyTail`\n\n包含文件：BP Cooling suit_3.0-1430-3-0-1763121454.zip / Cooling Suit_PonyTail-1430-1-2-1762630031.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_49_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_49_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#"
+  },
+  {
+    "id": "stellar-blade-mod-51",
+    "title": "Delta Dress-CNS",
+    "type": "standalone",
+    "size": "17.7 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "德尔塔礼服\n\n包含文件：DeltaDress-1620-1-0-1753418161.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_50_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_50_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-52",
+    "title": "EVE 制服-CNS",
+    "type": "standalone",
+    "size": "159.4 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "制服全合集（CNS All in one）\n\n包含文件：CNS All in one-808-2-1-1754489130.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_51_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_51_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-53",
+    "title": "Eve BP Nude",
+    "type": "standalone",
+    "size": "30.5 MB",
+    "tags": [
+      "清凉外观"
+    ],
+    "description": "清凉身形 7 变体（需同时开启同目录 `Base BP Body Textures 1.75` 基础皮肤贴图）\n\n包含文件：Base BP Body Textures 1.75 692 1.75 2026-07-16T09-15Z LglIePMJo.zip / BP_Nude 4.65 (7 variants) 692 4.65 2026-08-13T10-31Z lBWZE1GMI.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_52_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_52_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#"
+  },
+  {
+    "id": "stellar-blade-mod-54",
+    "title": "EVE Sunrise连衣裙-CNS",
+    "type": "standalone",
+    "size": "229.1 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "日出露背连衣裙（丝袜/光腿/背光变体选 1）\n\n包含文件：Back Light-704-2-0-1754491571.zip / Bareback Stocking-704-2-0-1760704094.zip / CNS Barelegs-704-2-1754413617.zip 等共 4 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_53_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_53_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-55",
+    "title": "Hot Costume-CNS",
+    "type": "standalone",
+    "size": "31.2 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "火辣热装\n\n包含文件：Hot Costume (Public Release)-1633-1-0-1753512676.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_54_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_54_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-56",
+    "title": "Minervha内衣 - CNS",
+    "type": "standalone",
+    "size": "31.1 MB",
+    "tags": [
+      "CNS换装",
+      "清凉外观"
+    ],
+    "description": "蕾丝内衣套装\n\n包含文件：Minervha Lingerie - CNS-1705-v1-1-1755225614.rar\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_55_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_55_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-57",
+    "title": "MK2 吉塔娜-CNS",
+    "type": "standalone",
+    "size": "38.0 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《真人快打 2》吉塔娜服装\n\n包含文件：MK2Kitana-1736-1-0-1754227830.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_56_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_56_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-58",
+    "title": "Motivation and Resonance-CNS",
+    "type": "standalone",
+    "size": "417.2 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "选 `YoRHafy CNS - Motivation / Resonance` + 必装 `MANDATORY - Custom F2 body texture` 皮肤贴图\n\n包含文件：Eve yakuza girl body texture-1393-1-0-1753526599.7z / Hide Panties - Motivation Resonance-1393-1-3-1753058858.7z / MANDATORY - Custom F2 body texture-1393-1-1-1752647321.7z 等共 14 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_57_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_57_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-59",
+    "title": "No.2 B 型制服-CNS",
+    "type": "standalone",
+    "size": "40.0 MB",
+    "tags": [
+      "CNS换装",
+      "角色联动"
+    ],
+    "description": "《尼尔》2B 经典制服\n\n包含文件：YoRHa N2 TypeB Uniform CNS v1.2.1 3577 1.2.1 2026-08-17T13-13Z cG409a51z.zip\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_58_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_58_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-60",
+    "title": "Orca pathfinder -CNS",
+    "type": "standalone",
+    "size": "157.2 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "推荐选 `Transparent orca CNS v2.0`（透明虎鲸服）\n\n包含文件：Transparent orca 1-1671-1-1-1753686933.zip / Transparent orca 2-1671-1-1-1753687249.zip / Transparent orca CNS-1671-2-0-1754665012.zip 等共 5 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_59_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_59_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-61",
+    "title": "Prototype neurolink suit-CNS",
+    "type": "standalone",
+    "size": "264.9 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "推荐选 `Neuro office CNS`（OL 办公服）\n\n包含文件：Neuro office CNS-1707-1-0-1753949888.zip / Neuro office default curvy-1707-1-0-1753949465.zip / Neuro office default-1707-1-0-1753949445.zip 等共 9 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_60_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_60_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-mod-62",
+    "title": "Urban Xedge-CNS",
+    "type": "standalone",
+    "size": "60.7 MB",
+    "tags": [
+      "CNS换装"
+    ],
+    "description": "选 `UrbanXedge (CNS)`\n\n包含文件：Urban Xedge (Public Release)-1603-1-0-1753317910.zip / Urban Xedge Pink (Public Release)-1603-1-0-1753317951.zip / Urban Xedge White (Public Release)-1603-1-0-1753317988.zip 等共 5 个\n\n【使用前必看】\n1. 优先开启核心前置：「前置-UE4SS 4.0 for Stellar Blade」与「前置-CNS定制纳米服系统」（进游戏按 N 键呼出换装菜单）。\n2. 多文件选包原则：若文件夹内同时包含 CNS 版和普通替装/旧版本，只需导入最新的 1 个 CNS 版即可，避免同套多版本冲突。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_61_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/sb5_61_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/c308af4c172f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewa2dMffCpAJ8WUmeEsXFA1?pwd=ap4k#",
+    "requires": [
+      "前置-UE4SS 4.0 for Stellar Blade",
+      "前置-CNS定制纳米服系统"
+    ]
+  },
+  {
+    "id": "stellar-blade-col-0",
+    "title": "剑星 MOD合集 0（216合1）",
+    "type": "collection",
+    "size": "19.68 GB",
+    "tags": [
+      "MOD合集",
+      "全汉化",
+      "含前置",
+      "外观合集"
+    ],
+    "includes": [
+      "1. 打开「一块游戏盒子」→ 左侧进入「一块Mod 中心」→ 绑定《剑星》游戏目录。",
+      "2. 点击顶部【+ 导入 MOD 压缩包】，选中本目录里的这个大压缩包。",
+      "3. 「一块Mod」会自动识别并将其拆分成 216 个带完整中文名称和分类的独立 MOD，无需手动解压！",
+      "4. 使用顺序："
+    ],
+    "description": "【使用要点】\n· 压缩包 剑星CNS前置全汉化版本整合包_v1.1...zip（约 19.7 GB），直导「一块Mod」自动拆分为 216 个全汉化独立 MOD（不占 C 盘，拆分需几分钟）。\n· 先开启 01、02 两个核心前置，再按需勾选任意 CNS 服装（互不冲突可多开），进游戏按 N 键呼出中文换装菜单自由切换。\n\n【核心 MOD 简明清单（序号 · 模组名 · 作用）】\n01. 【前置】UE4SS — 必开核心脚本框架，支撑 CNS 换装与功能模组运行\n02. 【前置】CNS 定制纳米服系统 — 必开独立换装系统，游戏内按 N 键随时切换已装服装\n03. 【CNS 服装与外观】（214 款） — 精选海量中文命名独立纳米服、联动角色外观与实用补丁，CNS 服装互不冲突可同时开启数十套",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/stellar-blade-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/stellar-blade-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/31450b131bed",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewbnFTWcUlraIVyqHZzrgA1?pwd=swu4#"
+  },
+  {
+    "id": "stellar-blade-col-1",
+    "title": "剑星 MOD合集 1（213个压缩包）",
+    "type": "collection",
+    "size": "8.65 GB",
+    "tags": [
+      "MOD合集",
+      "含前置",
+      "外观合集"
+    ],
+    "includes": [
+      "1. 本目录已自带核心前置，导入后请**优先开启这 2 个**：",
+      "2. 无需导入的文件：",
+      "3. 重要配套依赖："
+    ],
+    "description": "【使用要点】\n· 共 213 个压缩包，已自带前置：务必只开 UE4SS 4.0.0 R3 + CNS 2.2（切勿开旧版 UE4SS_v3.1.0-6，勿导 Chunk_Id 工具）；进游戏按 N 键换装。\n· 配套：BP 体型系列需配 Base BP Body Textures 1.75；White Aqua Pearl 需保留 Base Assets；CNS 服装互不冲突。\n\n【核心 MOD 简明清单（序号 · 文件/模组名 · 作用）】\n01. UE4SS 4.0.0 R3 For Stellar Blade — 必开核心脚本前置（忽略旧版 v3.1.0-6）\n02. CustomNanosuitSystem-1496-2-2 — 必开 CNS 独立换装系统，按 N 键呼出菜单\n03. Skip Startup Logos — 跳过进游戏时的厂商开场动画\n04. No Photo Mode Copyright — 去除拍照模式右下角版权水印\n05. EVE Voice Mod for ALL Languages — 伊芙全语言语音替换\n06. Eve Menu / Splash Art Pack / SelfiePhotoReplacer — 主菜单、启动图与自拍照片美化替换\n07. Quality physics(high CPU) — 高质量衣物与身体物理增强（较吃 CPU）\n08. Death Expression + Fixes for other Deaths — 角色战败死亡表情优化修复\n09. Universal Hair Accessory Remover CNS — 通用头发饰品一键隐藏工具\n10. Base BP Body Textures 1.75 — BP 体型系列（BP Nude/Apron/Royal Guard）必开基础皮肤贴图\n11. White Aqua Pearl Base Assets and CNS — 白珍珠系列基础资产前置\n12. 尼尔联动（Modular 2B / YoRHa N2 / YoRHafy Kunoichi） — 《尼尔》2B 与银影女忍 CNS 服装\n13. 妮姬联动（Nikke Plus AIO / D Killer Wife / Scarlet） — 《胜利女神：妮姬》大型服装合集与红莲/D 妻外观\n14. 第一后裔联动（Viessa / Hailey / Ines / Luna / Nell / Gley / Serena） — 温泉、冬日、兔女郎等十余款 TFD 高人气 CNS 服装\n15. 综合联动（RE4 艾达王 / FF7 礼服 / 猎天使魔女 / 鸣潮 Lupa / 灵蝶 / 死或生霞） — 跨作经典女角色 CNS 外观\n16. 其余 180+ 款精选 CNS 纳米服与外观 — 均为独立 CNS 槽位互不冲突，完整逐项清单见网盘内附说明.txt",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_2_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_2_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/214895ea7c2a",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewSyLH2JQeh2zNcBvNWH4A1?pwd=y3e5#"
+  },
+  {
+    "id": "stellar-blade-col-2",
+    "title": "剑星 MOD合集 2（87个压缩包）",
+    "type": "collection",
+    "size": "3.99 GB",
+    "tags": [
+      "MOD合集",
+      "含前置",
+      "外观合集"
+    ],
+    "includes": [
+      "1. 必备前置（优先开启）：",
+      "2. 无需导入的文件：",
+      "3. 基础贴图配套："
+    ],
+    "description": "【使用要点】\n· 共 87 个压缩包；优先开启 UE4SS（若已开 4.0.0 R3 则勿再开本包 v3.1.0-6）+ CNS 2.2 + CNS 2.2 FIX；勿导索引 collection_vxlpmv_27...7z。\n· 配套：CNS BP Nude 4.65 需配 Base BP Body Textures 1.75；EveOriginalProportions 会全局还原身材，与体型包冲突。\n\n【核心 MOD 简明清单（序号 · 文件/模组名 · 作用）】\n01. UE4SS_v3.1.0-6 — 脚本框架前置（与新版 4.0.0 R3 二选一）\n02. CustomNanosuitSystem-1496-2-2 — 必开 CNS 换装系统（游戏内按 N 键换装）\n03. CNS 2.2 FIX — CNS 2.2 兼容性修复补丁，建议与 CNS 同开\n04. Improved Perfect Defense — 放宽完美格挡判定窗口，战斗手感更丝滑\n05. Improved Air Dash — 增强空中冲刺距离与操控手感\n06. Improved Rush Cooldown — 缩短突进技能冷却时间\n07. FasterFishing-4x — 4 倍钓鱼速度，大幅减少等待时间\n08. DialogueQuickSkip V1.0 — 快速跳过重复剧情对话\n09. One Stop Camp Shop - Vitcoin Version — 营地商店一站式购买全物品\n10. Skip Startup Logos — 跳过开场厂商 Logo\n11. No Photo Mode Copyright — 去除拍照模式水印\n12. Photo Mode Don't Hide Character — 拍照拉近镜头时不隐藏角色模型\n13. Photo Mode No Collision — 拍照模式镜头自由穿墙无碰撞限制\n14. Stuck Hair Fixer — 修复长发卡住或穿模问题\n15. WalkFix — 修复角色行走动作异常\n16. ESE-Shield — 护盾与特效相关功能补丁\n17. ShorterMoansDamageAttack — 缩短战斗受击与攻击语音长度\n18. Base BP Body Textures 1.75 — 开启 CNS BP Nude 4.65 必备基础皮肤贴图\n19. 联动角色（Gley / Freyna / Viessa / Ines / 2B / 凯妮 / Rapi） — 第一后裔、尼尔与妮姬 CNS 联动服装\n20. 精选 CNS 服装（黑珍珠V2 / 赛博兔女郎 / 神经连接服 / 牡丹绣球 / 潮汐女仆 / 街头潮流 / 拉拉队 / 猩红之翼 / 可脱季风 / 学院风 / 比基尼 / 透视白珍珠等） — 60+ 款独立 CNS 服装，按 N 键自由切换",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_3_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_3_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/73d300b7233f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewWMVA4GgH7rUhviarL7WA1?pwd=ue9y#"
+  },
+  {
+    "id": "stellar-blade-col-3",
+    "title": "剑星 MOD合集 3（79个压缩包）",
+    "type": "collection",
+    "size": "4.13 GB",
+    "tags": [
+      "MOD合集",
+      "含前置",
+      "外观合集"
+    ],
+    "includes": [
+      "1. 必备前置：",
+      "2. 无需导入的文件：",
+      "3. 重要依赖提醒："
+    ],
+    "description": "【使用要点】\n· 共 79 个压缩包，自带 CNS 2.2（需搭配 UE4SS，按 N 键换装）；勿导 Chunk_Id 工具与 10KB 索引 .7z。\n· 依赖：Sky Siren Eve 需配 Custom F2 body texture；Black/Wild Wave 需配对应 Textures；Neurolink Suit 两版二选一；普通替装同槽位单选。\n\n【核心 MOD 简明清单（序号 · 文件/模组名 · 作用）】\n01. CustomNanosuitSystem-1496-2-2 — 必开 CNS 换装系统（需配 UE4SS）\n02. MANDATORY - Custom F2 body texture — Sky Siren Eve 必开基础身体贴图\n03. Revealing Black and Wild Wave - Textures — Black/Wild Wave 系列配套材质包\n04. 联动 CNS 服装（终极瓦尔比 / 维莎刺客 / CeleXtar Luna / 生化艾达王 / 尼尔凯妮 / YoRHafy 女忍与 Sky Siren） — 高人气跨作联动外观\n05. 热门 CNS 服装（黑珍珠V2 / 赛博兔女郎V2 / 假日兔 / 女忍 / Missing Link / 神经连接服 / 海洋女仆 / 虎鲸探索服 / 牡丹绣球V2 / 皇家卫队 / War Aegis / 青蛙服 / 高叉比基尼2.0 / 束缚装） — 40+ 款独立 CNS 纳米服\n06. InitialDesign-SeparateFilesCollection（319 MB） — 初始设计独立替换服装大合集（普通替装同槽位单选）\n07. Orca Stocking Remover — 去除虎鲸探索服丝袜补丁\n08. YoRHa A2 Outfit Waist Fix — 修复 A2 服装腰部模型问题\n09. Lily_No-Top — 同伴百合（Lily）清凉外观替换\n10. 其余普通替装与发型/面容/眼眸配饰（约 20 款） — 含荒野探险者、粉红透明 Doro、Nude and Gold 3.0 及经典/DLC 发型美化（完整清单见网盘内附说明.txt）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_4_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_4_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/da3770afef53",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewY5gNsqAKmW526ms3zt7A1?pwd=w42k#"
+  },
+  {
+    "id": "stellar-blade-col-4",
+    "title": "剑星 MOD合集 4（36个压缩包）",
+    "type": "collection",
+    "size": "2.46 GB",
+    "tags": [
+      "MOD合集",
+      "含前置",
+      "外观合集"
+    ],
+    "includes": [
+      "1. 必备前置：",
+      "2. 无需导入的文件：",
+      "3. 特殊说明："
+    ],
+    "description": "【使用要点】\n· 共 36 个压缩包，自带 CNS 2.2（需配 UE4SS，按 N 键换装）；勿导索引 Hotter-outfits...7z；USE IT ONLY IF USE OTHER SKIN MODS 仅贴图冲突时再开。\n· CNS 服装互不冲突可多开；普通替换类服装覆盖原版对应纳米服，同槽位每次只开 1 个。\n\n【核心 MOD 简明清单（序号 · 文件/模组名 · 作用）】\n01. CustomNanosuitSystem-1496-2-2 — 必开 CNS 换装系统（需配 UE4SS）\n02. EnhancedDodgeBlockRush x2 Version — 闪避、格挡与突进判定窗口翻倍，大幅提升战斗容错率\n03. ComboWindowTweaks_P — 优化连招输入判定窗口，出招更流畅\n04. Nails of Eve - AIO - CNS（1.35 GB） — 超全伊芙美甲合集（CNS 独立切换）\n05. SBPR 主包 / SBPR Extra / SBPR Alternative Outfits — 体型与服装重塑大包，可按需搭配\n06. Aerith cns — 《最终幻想 7》爱丽丝 CNS 联动外观\n07. (TFD) Viessa Hot Springs / Ines Telegenic — 《第一后裔》维莎温泉装与伊内丝 CNS 外观\n08. Prototype Neurolink / ROUND V1 / ShadowKunoichi / Transparent Santa / Wasteland Adventurer — 精选 CNS 独立纳米服\n09. Fishnet midsummer redhood / FourSeconds Destroyed Denim / Midriff Unveiled — 渔网小红帽、破洞牛仔与露腰赛车服（普通替装）\n10. CyberBunny_Ji / Cybernetic Bondage / glow line of Sporty Suit / Sporty Yellow Stockings — 兔女郎、束缚装与运动服发光条/黄丝袜（普通替装）\n11. Replace Crew Style Bare leg / Silver kunoichi nude / wave diver see-through / punk no top / RavenEditMoreExposed — 光腿乘员服、银色女忍、透视潜水服、朋克去上衣与渡鸦外观（普通替装同槽位单选）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_5_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/stellar-blade/stellarblade_5_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/1d916b6ba405",
+    "thunderLink": "https://pan.xunlei.com/s/VP7ewZzyz0011SMXukfn5J3EA1?pwd=v5j6#"
+  }
+]

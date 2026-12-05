@@ -1,0 +1,60 @@
+[
+  {
+    "id": "rdr2-scripthookv2",
+    "title": "ScriptHookRDR2 V2 核心脚本前置（荒野大镖客2）",
+    "type": "engine",
+    "version": "v2.0",
+    "size": "1.74 MB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "《荒野大镖客：救赎 2》必装底层脚本挂钩引擎（ScriptHookRDR2 V2），负责加载游戏根目录下的 .asi 脚本模组（如 Rampage 修改器、银行抢劫、决斗、猎犬随行等）。\n\n【使用方法】\n1. 直接导入「一块Mod」并优先开启（或解压至游戏根目录，与 RDR2.exe 同级）；\n2. 建议与 Lenny's Mod Loader Enhanced（LML）一起开启，仅限线下单人模式使用。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/red-dead-redemption-2-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/red-dead-redemption-2-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/fba5266f4b39",
+    "thunderLink": "https://pan.xunlei.com/s/VP7rK6ns56ls7ab88sZq-16QA1?pwd=fg3w#"
+  },
+  {
+    "id": "rdr2-lml-enhanced",
+    "title": "Lenny's Mod Loader Enhanced 资源加载前置（LML）",
+    "type": "engine",
+    "version": "v1.5",
+    "size": "155 KB",
+    "tags": [
+      "必备前置",
+      "核心引擎"
+    ],
+    "description": "《荒野大镖客：救赎 2》必装资源加载前置引擎（Lenny's Mod Loader Enhanced v1.5），负责加载 lml/ 目录下的所有 4K 材质、服装扩展（WhyEm's DLC）、物理与地图模组。\n\n【使用方法】\n1. 直接导入「一块Mod」并与 ScriptHookRDR2 V2 一起优先保持开启；\n2. 开启后再导入并启用《荒野大镖客2黄金合集》或其他外观/画质 MOD。",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/red-dead-redemption-2-hero.jpg",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/red-dead-redemption-2-hero.jpg"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/2cace8e2b74f",
+    "thunderLink": "https://pan.xunlei.com/s/VP7rK3JK_mr8ftTNICNexW_tA1?pwd=vq7x#"
+  },
+  {
+    "id": "RDR2-col-1",
+    "title": "荒野大镖客2黄金合集（41款）",
+    "type": "collection",
+    "size": "22.44 GB",
+    "tags": [
+      "MOD合集",
+      "4K画质",
+      "内容扩展包"
+    ],
+    "description": "合集清单（序号 · 文件名 · 作用）】\n01. 01_4k Characters-2174-v1-2-1732309804.rar（2.45 GB） — 全主线与支线重要角色的 4K 超清皮肤毛发材质\n02. 02_V1.4-1675-V1-4-1666252543.zip — A.E.M 真实物理布娃娃系统，大幅增强中弹与倒地反应\n03. 03_AaronPedaccuracyfix-2268-1-0-1685658702.rar — 敌人射击准度电影化平衡与子弹呼啸特效（与 28 二选一）\n04. 04_Ambient Gang Main File-822-8-0-BOI-1676997470.rar — 真实帮派地盘生态，敌对帮派盘踞各自势力范围巡逻\n05. 05_Arthur Redone Main-701-1-0-1622332684.zip — 亚瑟原版沧桑风格的高清面部皮肤重制（与 41 二选一）\n06. 06_Automatic Greet Replies 1.1-452-1-1-1616567699.zip — 高荣誉状态下自动礼貌回应路人打招呼并涨荣誉\n07. 07_Bandit Hideouts v1.6-2213-1-6-1687390651.zip — 全地图新增动态强盗据点、半路伏击与游荡帮派事件\n08. 08_Bank Robbery-167-1-1-1578885876.zip — 自由探索模式随时抢劫瓦伦丁、罗兹与圣丹尼斯银行\n09. 09_Ultra-sharp TAA-2188-1-1-1682590959.rar — 超锐利 TAA 抗锯齿优化，解决原版画面发虚发糊\n10. 10_BountiesExpansion.rar-1073-1-4-4-1685774408.rar — 赏金猎人任务无限扩展（仅开新版 1.4.4，删除旧版 1.4.2）\n11. 11_Classic Weapon Wheel and Icons-935-1-00-1630339945.rar — 替换为《荒野大镖客1》经典复古武器轮盘图标与枪名\n12. 12_Cowgirls Revisioned-1843-final-hotfix-1676825051.zip — 西部世界新增武装女牛仔、女性骑手与荒野女露营者\n13. 13_Final Update-569-final-1636899737.rar — 犯罪与通缉法律系统重平衡，荒野犯罪无通缉、目击限 1 人\n14. 14_Cut Dialogue Restoration and Enhancement 2.1-308-2-1-1604968460.zip — 恢复游戏删减的战斗嘲讽语音与赶马车吆喝台词\n15. 15_DogCompanion.rar-725-1-1-0-1661494986.rar — 抚摸狗狗建立羁绊，收养专属猎犬随行闯荡西部\n16. 16_Drag NPCs-1386-1-0-2-1679188492.rar — 自由模式下连按两次 G 键推倒并拖拽威慑制伏路人\n17. 17_Duels.rar-500-1-2-1-1679812694.rar — 靠近任意配枪 NPC 即可发起电影级 1v1 西部拔枪决斗\n18. 18_First Person Walk Fix-392-1-4-1622571076.zip — 修复第一人称默认小跑手感，改为默认自然慢走\n19. 19_GunFX-1186-1-1-1639714903.zip — 增强开火枪口火焰与连续射击后的枪管持续硝烟效果\n20. 20_John Marston Animation Overhaul V2.7.1-774-2-7-1-1629391651.zip — 尾声约翰动作大修，还原《荒野大镖客1》经典枪手姿态\n21. 21_kill_children-199-1-1-1641868145.zip — 解除圣丹尼斯报童与街头小混混等未成年 NPC 攻击限制\n22. 22_Longer Days-41-3-1-2-1774217065.zip — 大幅延长游戏昼夜时间流逝，任务期间自动暂停防卡关\n23. 23_Maverick Weapons-850-4-1-1653776602.rar / 23_Tunables Add-on-850-4-0-3-1650153829.rar — 枪械手感与全特殊弹药大修（先主包后附加包依次开启）\n24. 24_No Honor System-2215-1-0-1683611052.zip — 彻底冻结锁定荣誉值，抢劫杀人不再掉荣誉\n25. 25_WeaponWheelNoTimeSlow-1276-1-0-0-1641840083.rar — 取消打开武器轮盘时的慢动作子弹时间，切枪更硬核\n26. 26_Online Content Unlocker-1688-1-1-1666368499.zip — 核心必备前置，解锁单人模式加载线上服装与室内场景\n27. 27_Open All Interiors 1.8-352-1-8-1678109048.zip — 解锁原版常年紧闭的数十个建筑大门与室内探索空间\n28. 28_Ped Accuracy Fix-1045-4-0-1647503201.zip — 削弱敌人超远距离隔空点射命中率（与 03 二选一）\n29. 29_RDR2 Reshade-31-1-0-1573347747.rar — 照片级写实画质 ReShade 滤镜预设（需手动装本体）\n30. 30_Rampage-233-1-6-1-1659111643.zip — 最强内置全能修改器，游戏内按 F5 呼出功能菜单\n31. 31_Realistic Loadouts-1371-2-2-1682166622.rar — 按 1899 年历史考据重配帮派武器，支持敌方双持手枪\n32. 32_Remove Satchel-2235-1-0-1684187254.rar — 隐藏主角身上的斜挎背包模型，解决长款风衣穿模问题\n33. 33_Remove Camera shake and Cutscene black bars 1.3-1001-1-3-1-1672605199.zip — 移除镜头剧烈晃动与过场动画上下电影黑边\n34. 34_RDR2-Stagecoaches.rar-869-1-0-2-1628440496.rar — 全地图生成无限循环的随机驿站马车抢劫任务\n35. 35_Stash That Lantern 2.8-333-2-8-1613119186.zip — 手提灯可自由挂在腰间背包或马鞍上解放双手\n36. 36_UpscaledTerrain4Kaddon-1860-2-0-1675417600.rar（4.85 GB） — 全地图地面泥土、草地与山体岩石 4K 高清重制材质\n37. 37_UpscaledAnimals Large Mammals-1949-1-0-1674255230.rar（2.34 GB） — 大型野生动物（熊、鹿、野牛、美洲狮等）及毛皮高清材质\n38. 38_UpscaledAnimals Medium Mammals-1938-1-0-1673957638.rar（1.95 GB） — 中型野生动物（狼、狐狸、野猪、狗等）及毛皮高清材质\n39. 39_Main weapons-928-2-0-1637410755.rar（3.88 GB） — 全枪械枪身金属雕刻与木质枪托高清材质（需 Vulkan）\n40. 40_WhyEm's DLC Red Dead Offline Edition-671-1-0-1-1-1657192601.zip（1.80 GB） — 著名豪华外观大包，新增超 2500 件服饰发型马鞍与涂装\n41. 41_YCA_MAIN_FILES-762-1-1-1624459842.zip（240.1 MB） — 年轻清爽版亚瑟面部模型与皮肤贴图（与 05 二选一）",
+    "previewImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/rdr2_col_1.webp",
+    "images": [
+      "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/collections/rdr2_col_1.webp"
+    ],
+    "quarkLink": "https://pan.quark.cn/s/09972fd0cb83",
+    "thunderLink": "https://pan.xunlei.com/s/VP7rHqQyXwA01BPjpY0w3ip6A1?pwd=cjez#",
+    "requires": [
+      "ScriptHookRDR2 V2 核心脚本前置（荒野大镖客2）",
+      "Lenny's Mod Loader Enhanced 资源加载前置（LML）"
+    ]
+  }
+]
