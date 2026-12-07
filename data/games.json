@@ -52,12 +52,12 @@
     "title": "影之刃零",
     "image": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/phantom-blade-zero-cover.jpg",
     "letter": "Y",
-    "modCount": 2,
+    "modCount": 3,
     "engineCount": 0,
     "standaloneCount": 0,
-    "collectionCount": 2,
+    "collectionCount": 3,
     "heroImage": "https://pub-1f2ba50106ed4026bd217cd777924d22.r2.dev/MYMOD/images/covers/phantom-blade-zero-hero.jpg",
-    "realModCount": 108
+    "realModCount": 109
   },
   {
     "id": "final-fantasy-7-remake",
