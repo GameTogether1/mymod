@@ -444,32 +444,19 @@ function openOrderInputModal() {
         ]);
 
         try {
-            // 订单号查重，防止同一订单号重复激活多个账号
-            const { data: existingOrder, error: checkError } = await withTimeout(
-                supabaseClient
-                    .from('GameTogether')
-                    .select('id, order_id')
-                    .eq('order_id', orderNo)
-                    .maybeSingle()
+            // 服务端安全 RPC 查重并开通会员
+            const { data: rpcRes, error } = await withTimeout(
+                supabaseClient.rpc('activate_vip_by_order', { p_order_id: orderNo })
             );
 
-            if (checkError) throw checkError;
-            if (existingOrder) {
-                window.showToast('该订单号已被使用', 'error');
+            if (error) throw error;
+            if (!rpcRes?.ok) {
+                window.showToast(rpcRes?.message || '该订单号无效或已被使用', 'error');
                 shakeForm(document.getElementById('order-content'));
                 submitBtn.disabled = false;
                 submitBtn.textContent = '提交';
                 return;
             }
-
-            const { error } = await withTimeout(
-                supabaseClient
-                    .from('GameTogether')
-                    .update({ is_member: true, order_id: orderNo })
-                    .eq('id', currentUser.id)
-            );
-
-            if (error) throw error;
             currentUserProfile = { ...currentUserProfile, is_member: true, order_id: orderNo };
             window.showToast('会员开通成功！', 'success');
             close();
